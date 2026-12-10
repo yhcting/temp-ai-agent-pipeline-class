@@ -1,0 +1,135 @@
+{
+  "_env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "cases": {
+    "GET /api/v2/documents/": {
+      "body": {
+        "items": [],
+        "meta": {
+          "total_count": 0
+        }
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 200,
+      "url": "/api/v2/documents/"
+    },
+    "GET /api/v2/documents/1/": {
+      "body": {
+        "message": "No Document matches the given query."
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 404,
+      "url": "/api/v2/documents/1/"
+    },
+    "GET /api/v2/documents/9999/": {
+      "body": {
+        "message": "No Document matches the given query."
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 404,
+      "url": "/api/v2/documents/9999/"
+    },
+    "GET /api/v2/documents/?fields=*": {
+      "body": {
+        "items": [],
+        "meta": {
+          "total_count": 0
+        }
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 200,
+      "url": "/api/v2/documents/?fields=*"
+    },
+    "GET /api/v2/documents/?fields=title": {
+      "body": {
+        "items": [],
+        "meta": {
+          "total_count": 0
+        }
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 200,
+      "url": "/api/v2/documents/?fields=title"
+    },
+    "GET /api/v2/documents/?limit=1": {
+      "body": {
+        "items": [],
+        "meta": {
+          "total_count": 0
+        }
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 200,
+      "url": "/api/v2/documents/?limit=1"
+    },
+    "GET /api/v2/documents/?limit=5&offset=5": {
+      "body": {
+        "items": [],
+        "meta": {
+          "total_count": 0
+        }
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 200,
+      "url": "/api/v2/documents/?limit=5&offset=5"
+    },
+    "GET /api/v2/documents/?order=-id": {
+      "body": {
+        "items": [],
+        "meta": {
+          "total_count": 0
+        }
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 200,
+      "url": "/api/v2/documents/?order=-id"
+    },
+    "GET /api/v2/documents/?order=title": {
+      "body": {
+        "items": [],
+        "meta": {
+          "total_count": 0
+        }
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 200,
+      "url": "/api/v2/documents/?order=title"
+    },
+    "GET /api/v2/documents/?search=x": {
+      "body": {
+        "items": [],
+        "meta": {
+          "total_count": 0
+        }
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 200,
+      "url": "/api/v2/documents/?search=x"
+    },
+    "GET /api/v2/documents/?tags=x": {
+      "body": {
+        "items": [],
+        "meta": {
+          "total_count": 0
+        }
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 200,
+      "url": "/api/v2/documents/?tags=x"
+    }
+  }
+}

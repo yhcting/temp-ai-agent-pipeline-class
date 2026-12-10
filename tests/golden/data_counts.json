@@ -1,0 +1,25 @@
+{
+  "documents": 0,
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "images": 37,
+  "pages_by_type": {
+    "base.formpage": 1,
+    "base.gallerypage": 1,
+    "base.homepage": 1,
+    "base.standardpage": 1,
+    "blog.blogindexpage": 1,
+    "blog.blogpage": 6,
+    "breads.breadpage": 11,
+    "breads.breadsindexpage": 1,
+    "locations.locationpage": 6,
+    "locations.locationsindexpage": 1,
+    "wagtailcore.page": 1
+  },
+  "pages_live": 31,
+  "pages_total": 31,
+  "tags": 13
+}

@@ -1,0 +1,229 @@
+{
+  "_env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "cases": {
+    "DELETE /api/v2/documents/": {
+      "body": {
+        "detail": "Method \"DELETE\" not allowed."
+      },
+      "content_type": "application/json",
+      "method": "DELETE",
+      "status": 405,
+      "url": "/api/v2/documents/"
+    },
+    "DELETE /api/v2/images/": {
+      "body": {
+        "detail": "Method \"DELETE\" not allowed."
+      },
+      "content_type": "application/json",
+      "method": "DELETE",
+      "status": 405,
+      "url": "/api/v2/images/"
+    },
+    "DELETE /api/v2/pages/": {
+      "body": {
+        "detail": "Method \"DELETE\" not allowed."
+      },
+      "content_type": "application/json",
+      "method": "DELETE",
+      "status": 405,
+      "url": "/api/v2/pages/"
+    },
+    "DELETE /api/v2/pages/62/": {
+      "body": {
+        "detail": "Method \"DELETE\" not allowed."
+      },
+      "content_type": "application/json",
+      "method": "DELETE",
+      "status": 405,
+      "url": "/api/v2/pages/62/"
+    },
+    "GET /api/v2/": {
+      "body_checked": false,
+      "method": "GET",
+      "status": 404,
+      "url": "/api/v2/"
+    },
+    "GET /api/v2/documents": {
+      "body_checked": false,
+      "location": "/api/v2/documents/",
+      "method": "GET",
+      "status": 301,
+      "url": "/api/v2/documents"
+    },
+    "GET /api/v2/documents/find/?x=1": {
+      "body": {
+        "message": "not found"
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 404,
+      "url": "/api/v2/documents/find/?x=1"
+    },
+    "GET /api/v2/images": {
+      "body_checked": false,
+      "location": "/api/v2/images/",
+      "method": "GET",
+      "status": 301,
+      "url": "/api/v2/images"
+    },
+    "GET /api/v2/images/find/?x=1": {
+      "body": {
+        "message": "not found"
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 404,
+      "url": "/api/v2/images/find/?x=1"
+    },
+    "GET /api/v2/pages": {
+      "body_checked": false,
+      "location": "/api/v2/pages/",
+      "method": "GET",
+      "status": 301,
+      "url": "/api/v2/pages"
+    },
+    "GET /api/v2/pages/find/": {
+      "body": {
+        "message": "not found"
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 404,
+      "url": "/api/v2/pages/find/"
+    },
+    "GET /api/v2/pages/find/?html_path=/": {
+      "body_checked": false,
+      "location": "http://127.0.0.1:8000/api/v2/pages/60/",
+      "method": "GET",
+      "status": 302,
+      "url": "/api/v2/pages/find/?html_path=/"
+    },
+    "GET /api/v2/pages/find/?html_path=/blog/": {
+      "body_checked": false,
+      "location": "http://127.0.0.1:8000/api/v2/pages/61/",
+      "method": "GET",
+      "status": 302,
+      "url": "/api/v2/pages/find/?html_path=/blog/"
+    },
+    "GET /api/v2/pages/find/?html_path=/blog/wild-yeast/": {
+      "body_checked": false,
+      "location": "http://127.0.0.1:8000/api/v2/pages/62/",
+      "method": "GET",
+      "status": 302,
+      "url": "/api/v2/pages/find/?html_path=/blog/wild-yeast/"
+    },
+    "GET /api/v2/pages/find/?html_path=/nope/": {
+      "body": {
+        "message": "not found"
+      },
+      "content_type": "application/json",
+      "method": "GET",
+      "status": 404,
+      "url": "/api/v2/pages/find/?html_path=/nope/"
+    },
+    "HEAD /api/v2/documents/": {
+      "body_empty": true,
+      "content_type": "application/json",
+      "method": "HEAD",
+      "status": 200,
+      "url": "/api/v2/documents/"
+    },
+    "HEAD /api/v2/images/": {
+      "body_empty": true,
+      "content_type": "application/json",
+      "method": "HEAD",
+      "status": 200,
+      "url": "/api/v2/images/"
+    },
+    "HEAD /api/v2/pages/": {
+      "body_empty": true,
+      "content_type": "application/json",
+      "method": "HEAD",
+      "status": 200,
+      "url": "/api/v2/pages/"
+    },
+    "HEAD /api/v2/pages/62/": {
+      "body_empty": true,
+      "content_type": "application/json",
+      "method": "HEAD",
+      "status": 200,
+      "url": "/api/v2/pages/62/"
+    },
+    "POST /api/v2/documents/": {
+      "body": {
+        "detail": "Method \"POST\" not allowed."
+      },
+      "content_type": "application/json",
+      "method": "POST",
+      "status": 405,
+      "url": "/api/v2/documents/"
+    },
+    "POST /api/v2/images/": {
+      "body": {
+        "detail": "Method \"POST\" not allowed."
+      },
+      "content_type": "application/json",
+      "method": "POST",
+      "status": 405,
+      "url": "/api/v2/images/"
+    },
+    "POST /api/v2/pages/": {
+      "body": {
+        "detail": "Method \"POST\" not allowed."
+      },
+      "content_type": "application/json",
+      "method": "POST",
+      "status": 405,
+      "url": "/api/v2/pages/"
+    },
+    "POST /api/v2/pages/62/": {
+      "body": {
+        "detail": "Method \"POST\" not allowed."
+      },
+      "content_type": "application/json",
+      "method": "POST",
+      "status": 405,
+      "url": "/api/v2/pages/62/"
+    },
+    "PUT /api/v2/documents/": {
+      "body": {
+        "detail": "Method \"PUT\" not allowed."
+      },
+      "content_type": "application/json",
+      "method": "PUT",
+      "status": 405,
+      "url": "/api/v2/documents/"
+    },
+    "PUT /api/v2/images/": {
+      "body": {
+        "detail": "Method \"PUT\" not allowed."
+      },
+      "content_type": "application/json",
+      "method": "PUT",
+      "status": 405,
+      "url": "/api/v2/images/"
+    },
+    "PUT /api/v2/pages/": {
+      "body": {
+        "detail": "Method \"PUT\" not allowed."
+      },
+      "content_type": "application/json",
+      "method": "PUT",
+      "status": 405,
+      "url": "/api/v2/pages/"
+    },
+    "PUT /api/v2/pages/62/": {
+      "body": {
+        "detail": "Method \"PUT\" not allowed."
+      },
+      "content_type": "application/json",
+      "method": "PUT",
+      "status": 405,
+      "url": "/api/v2/pages/62/"
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "posts": {
+    "/blog/bread-circuses/": {
+      "authors": [
+        "Olivia Ava"
+      ],
+      "body_text": "Baking is a method of cooking food that uses prolonged dry heat, normally in an oven, but also in hot ashes, or on hot stones. The most common baked item is bread but many other types of foods are baked. Olivia Ava Feb. 14, 2019 Heat is gradually transferred \"from the surface of cakes, cookies, and breads to their centre. As heat travels through it transforms batters and doughs into baked goods with a firm dry crust and a softer centre\".[2] Baking can be combined with grilling to produce a hybrid barbecue variant by using both methods simultaneously, or one after the other. Baking is related to barbecuing because the concept of the masonry oven is similar to that of a smoke pit. Soda Bread - Creative Commons Because of historical social and familial roles, baking has traditionally been performed at home by women for domestic consumption and by men in bakeries and restaurants for local consumption. When production was industrialized, baking was automated by machines in large factories. The art of baking remains a fundamental skill and is important for nutrition, as baked goods, especially breads, are a common but important food, both from an economic and cultural point of view. A person who prepares baked goods as a profession is called a baker. - Tagged with: yeast fire",
+      "breadcrumb": [
+        "Home",
+        "Blog",
+        "Bread and Circuses"
+      ],
+      "date": "Feb. 14, 2019",
+      "h1": [
+        "Bread and Circuses"
+      ],
+      "headings": [],
+      "intro": "Baking is a method of cooking food that uses prolonged dry heat, normally in an oven, but also in hot ashes, or on hot stones. The most common baked item is bread but many other types of foods are baked.",
+      "status": 200,
+      "tags": [
+        {
+          "href": "/blog/tags/yeast",
+          "text": "yeast"
+        },
+        {
+          "href": "/blog/tags/fire",
+          "text": "fire"
+        }
+      ],
+      "title_tag": "Wagtail demo bakery Bread and Circuses"
+    },
+    "/blog/desserts-benefits/": {
+      "authors": [
+        "Olivia Ava"
+      ],
+      "body_text": "A Boston cream pie is a yellow butter cake that is filled with custard or cream and topped with chocolate glaze. Olivia Ava Feb. 24, 2019 Despite its name, it is in fact a cake, and not a pie.[2] The dessert acquired its name when cakes and pies were cooked in the same pans, and the words were used interchangeably.[3] In the latter part of the 19th century, this type of cake was variously called a \"cream pie\", a \"chocolate cream pie\", or a \"custard cake\".[3] Owners of the Parker House Hotel in Boston claim that the Boston cream pie was first created at the hotel by Armenian-French chef M. Sanzian in 1856.[4] Called a \"Chocolate Cream Pie\", this cake consisted of two layers of French butter sponge cake filled with crème pâtissière and brushed with a rum syrup, its side coated with crème pâtissière overlain with toasted sliced almonds, and the top coated with chocolate fondant.[5] However, historians dispute this claim to primacy; while this cake may have been served then, there is no specific contemporaneous evidence of it, and custard-filled cake was already popular at that time.[3] Central Bakery - Creative Commons The cake is likely derived from the Washington pie, a two-layer yellow cake filled with jam and topped with confectioner's sugar, for which pastry cream of custard eventually replaced the jam, and a chocolate glaze replaced the confectioner's sugar.[2] Today, the cake is topped with a chocolate glaze (such as ganache) and sometimes powdered sugar or a cherry. The name first appeared in the 1872 Methodist Almanac.[3] Another early printed use of the term \"Boston cream pie\" occurred in the Granite Iron Ware Cook Book, printed in 1878.[2] The earliest known recipe of the modern variant was printed in Miss Parloa's Kitchen Companion in 1887 as \"Chocolate Cream Pie\".[2] Tagged with: dessert",
+      "breadcrumb": [
+        "Home",
+        "Blog",
+        "Desserts with Benefits"
+      ],
+      "date": "Feb. 24, 2019",
+      "h1": [
+        "Desserts with Benefits"
+      ],
+      "headings": [],
+      "intro": "A Boston cream pie is a yellow butter cake that is filled with custard or cream and topped with chocolate glaze.",
+      "status": 200,
+      "tags": [
+        {
+          "href": "/blog/tags/dessert",
+          "text": "dessert"
+        }
+      ],
+      "title_tag": "Wagtail demo bakery Desserts with Benefits"
+    },
+    "/blog/icelandic-baking/": {
+      "authors": [
+        "Lightnin' Hopkins"
+      ],
+      "body_text": "Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through to the present. Lightnin' Hopkins March 21, 2019 Four grain types dominated in the Nordic countries: barley and rye are the oldest; wheat and oats are more recent. During the Iron Age (500 AD – 1050 AD), rye became the most commonly used grain, followed by barley and oats. Rye was also the most commonly used grain for bread up until the beginning of the 20th century. Today, older grain types such as emmer and spelt are once again being cultivated and new bread types are being developed from these grains. Archaeological finds in Denmark indicate use of the two triticum (wheat) species, emmer and einkorn, during the Mesolithic Period (8900 BC – 3900 BC). There is no direct evidence of bread-making, but cereals have been crushed, cooked and served as porridge since at least 4,200 BC. During the Neolithic Period (3900 BC – 1800 BC), when agriculture was introduced, barley seems to have taken over to some extent, and ceramic plates apparently used for baking are found. Moulded cereals, with water added to make a dough and baked or fried in the shape of bread, are known as burial gifts in Iron Age graves (200 AD onwards) in the Mälardalen area of central Sweden. However, it is not certain that this bread was eaten; it could just have been a burial gift. During the Bronze Age (1800 BC – 500 AD), oats and the triticum species spelt seem to have been the most commonly used grains, and we see the first real ovens, probably used for baking small loaves and perhaps the first bread (probably around 400 AD). Baking Soda - Creative Commons Scandinavian soldiers in Roman times apparently learned baking techniques when working as mercenaries in the Roman army (200–400 AD). They subsequently took the technique home with them to show that they had been employed in high status work on the continent[citation needed]. Early Christian traditions promoted an interest in bread. Culturally, German traditions have influenced most of the bread types in the Nordic countries. In the eastern part of Finland, there is a cultural link to Russia and Slavic bread traditions. In the Nordic countries, bread was the main part of a meal until the late 18th century. Four different bread regions can be found in the Nordic area in the late 19th century. In the south, soft rye bread dominated. Further north came crisp bread, usually baked with rye, then thin and crispy barley bread. In the far north, soft barley loaves dominated. During the 19th century, potatoes began to become the centrepiece of meals and bread was put aside as an extra source of carbohydrates in a meal. Bread still retained its key function for breakfast, as the open sandwich is a starter for most Nordic people today and potatoes are used as a centrepiece in lunches and dinners. Fresh baked - Creative Commons A history of Nordic bread from around 1000 AD and some contemporary types and bread innovations is presented below. Countries are presented in alphabetic order (Denmark, Finland, Iceland, Norway and Sweden). The names of the bread types are mostly given in both the contemporary national language and in English. Tagged with: grain fermentation",
+      "breadcrumb": [
+        "Home",
+        "Blog",
+        "The Great Icelandic Baking Show"
+      ],
+      "date": "March 21, 2019",
+      "h1": [
+        "The Great Icelandic Baking Show"
+      ],
+      "headings": [],
+      "intro": "Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through to the present.",
+      "status": 200,
+      "tags": [
+        {
+          "href": "/blog/tags/grain",
+          "text": "grain"
+        },
+        {
+          "href": "/blog/tags/fermentation",
+          "text": "fermentation"
+        }
+      ],
+      "title_tag": "Wagtail demo bakery The Great Icelandic Baking Show"
+    },
+    "/blog/joy-baking-soda/": {
+      "authors": [
+        "Lightnin' Hopkins",
+        "Roberta Johnson"
+      ],
+      "body_text": "During the early years of European settlement of the Americas, settlers and some groups of Indigenous peoples of the Americas used soda or pearl ash, more commonly known as potash (pot ash) or potassium carbonate, as a leavening agent (the forerunner to baking soda) in quick breads. Lightnin' Hopkins Roberta Johnson Feb. 8, 2019 Since it has long been known and is widely used, the salt has many related names such as baking soda, bread soda, cooking soda, and bicarbonate of soda. In colloquial usage, the names sodium bicarbonate and bicarbonate of soda are often truncated. Forms such as sodium bicarb, bicarb soda, bicarbonate, bicarb, or even bica are common. The word saleratus, from Latin sal æratus meaning \"aerated salt\", was widely used in the 19th century for both sodium bicarbonate and potassium bicarbonate. Fresh baked - Creative Commons The prefix, bi, in bicarbonate comes from an outdated naming system and is based on the observation that there is twice as much carbonate (CO3) per sodium in sodium bicarbonate (NaHCO3) as there is carbonate per sodium in sodium carbonate (Na2CO3) and other carbonates. The modern way of analyzing the situation based on the exact chemical composition (which was unknown when the name sodium bicarbonate was coined) says this the other way around: there is half as much sodium in NaHCO3 as in Na2CO3 (Na versus Na2). Cornucopia of Breads - Creative Commons Tagged with: grain soda yeast",
+      "breadcrumb": [
+        "Home",
+        "Blog",
+        "The Joy of (Baking) Soda"
+      ],
+      "date": "Feb. 8, 2019",
+      "h1": [
+        "The Joy of (Baking) Soda"
+      ],
+      "headings": [],
+      "intro": "During the early years of European settlement of the Americas, settlers and some groups of Indigenous peoples of the Americas used soda or pearl ash, more commonly known as potash (pot ash) or potassium carbonate, as a leavening agent (the forerunner to baking soda) in quick breads.",
+      "status": 200,
+      "tags": [
+        {
+          "href": "/blog/tags/grain",
+          "text": "grain"
+        },
+        {
+          "href": "/blog/tags/soda",
+          "text": "soda"
+        },
+        {
+          "href": "/blog/tags/yeast",
+          "text": "yeast"
+        }
+      ],
+      "title_tag": "Wagtail demo bakery The Joy of (Baking) Soda"
+    },
+    "/blog/sliced-bread/": {
+      "authors": [
+        "Roberta Johnson",
+        "Lightnin' Hopkins"
+      ],
+      "body_text": "Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to be used for the preparation of sandwiches. Roberta Johnson Lightnin' Hopkins Feb. 2, 2019 Sandwich breads are produced in many varieties, such as white, whole wheat, sourdough, rye, multigrain and others. Sandwich bread may be formulated to slice easily,[8] cleanly or uniformly, and may have a fine crumb (the soft, inner part of bread) and a light texture.[4] Sandwich bread may be designed to have a balanced proportion of crumb and crust, whereby the bread holds and supports fillings in place and reduces drips and messiness. Some may be designed to not become crumbly, hardened, dried or have too squishy a texture. Vegetables are a must on a diet. I suggest carrot cake, zucchini bread, and pumpkin pie. Jim Davis Belgian Waffle - Creative Commons Sandwich bread can refer to cross-sectionally square, sliced white and wheat bread, which has been described as \"perfectly designed for holding square luncheon meat\".[10] The bread used for preparing finger sandwiches is sometimes referred to as sandwich bread.[10] Pan de molde is a sandwich loaf.[11][12] Some sandwich breads are designed for use in the creation of specific types of sandwiches, such as the submarine sandwich.[13] For barbecuing, use of a high-quality white sandwich bread has been described as suitable for toasting over a fire.[14] Gluten-free sandwich bread may be prepared using gluten-free flour, teff flour.[15][16] and other ingredients. In the 1930s in the United States, the term sandwich loaf referred to sliced bread.[10] In contemporary times, U.S. consumers sometimes refer to white bread such as Wonder Bread as sandwich bread and sandwich loaf.[1] Wonder Bread produced and marketed a bread called Wonder Round sandwich bread, which was designed to be used with round-shaped cold cuts and other fillings such as eggs and hamburgers, but it was discontinued due to low consumer demand.[17] American sandwich breads have historically included some fat derived from the use of milk or oil to enrich the bread. Tagged with: sandwich baking",
+      "breadcrumb": [
+        "Home",
+        "Blog",
+        "The Greatest Thing Since Sliced Bread"
+      ],
+      "date": "Feb. 2, 2019",
+      "h1": [
+        "The Greatest Thing Since Sliced Bread"
+      ],
+      "headings": [],
+      "intro": "Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to be used for the preparation of sandwiches.",
+      "status": 200,
+      "tags": [
+        {
+          "href": "/blog/tags/sandwich",
+          "text": "sandwich"
+        },
+        {
+          "href": "/blog/tags/baking",
+          "text": "baking"
+        }
+      ],
+      "title_tag": "Wagtail demo bakery The Greatest Thing Since Sliced Bread"
+    },
+    "/blog/wild-yeast/": {
+      "authors": [
+        "Roberta Johnson"
+      ],
+      "body_text": "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal species that can take both forms (depending on temperature or other conditions) are called dimorphic fungi (\"dimorphic\" means \"having two forms\"). Roberta Johnson Jan. 12, 2019 Yeasts are eukaryotic, single-celled microorganisms classified as members of the fungus kingdom. The yeast lineage[which?] originated hundreds of millions of years ago, and 1,500 species are currently identified.[1][2][3] They are estimated to constitute 1% of all described fungal species.[4] Yeasts are unicellular organisms which evolved from multicellular ancestors,[5] with some species having the ability to develop multicellular characteristics by forming strings of connected budding cells known as pseudohyphae or false hyphae.[6] Yeast sizes vary greatly, depending on species and environment, typically measuring 3–4 µm in diameter, although some yeasts can grow to 40 µm in size.[7] Most yeasts reproduce asexually by mitosis, and many do so by the asymmetric division process known as budding. Contrast with Molds Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal species that can take both forms (depending on temperature or other conditions) are called dimorphic fungi (\"dimorphic\" means \"having two forms\"). By fermentation, the yeast species Saccharomyces cerevisiae converts carbohydrates to carbon dioxide and alcohols – for thousands of years the carbon dioxide has been used in baking and the alcohol in alcoholic beverages.[8] It is also a centrally important model organism in modern cell biology research, and is one of the most thoroughly researched eukaryotic microorganisms. Researchers have used it to gather information about the biology of the eukaryotic cell and ultimately human biology.[9] Other species of yeasts, such as Candida albicans, are opportunistic pathogens and can cause infections in humans. Yeasts have recently been used to generate electricity in microbial fuel cells,[10] and produce ethanol for the biofuel industry. Yeasts do not form a single taxonomic or phylogenetic grouping. The term \"yeast\" is often taken as a synonym for Saccharomyces cerevisiae,[11] but the phylogenetic diversity of yeasts is shown by their placement in two separate phyla: the Ascomycota and the Basidiomycota. The budding yeasts (\"true yeasts\") are classified in the order Saccharomycetales,[12] within the phylum Ascomycota. Raised Yummy - Creative Commons Tagged with: yeast fermentation",
+      "breadcrumb": [
+        "Home",
+        "Blog",
+        "Tracking Wild Yeast"
+      ],
+      "date": "Jan. 12, 2019",
+      "h1": [
+        "Tracking Wild Yeast"
+      ],
+      "headings": [
+        "Contrast with Molds"
+      ],
+      "intro": "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal species that can take both forms (depending on temperature or other conditions) are called dimorphic fungi (\"dimorphic\" means \"having two forms\").",
+      "status": 200,
+      "tags": [
+        {
+          "href": "/blog/tags/yeast",
+          "text": "yeast"
+        },
+        {
+          "href": "/blog/tags/fermentation",
+          "text": "fermentation"
+        }
+      ],
+      "title_tag": "Wagtail demo bakery Tracking Wild Yeast"
+    }
+  }
+}

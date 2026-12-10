@@ -1,0 +1,724 @@
+{
+  "captured_with": "python -m tests.capture.locations",
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "index": {
+    "breadcrumb": [
+      [
+        "Home",
+        "/"
+      ],
+      [
+        "Locations",
+        null
+      ]
+    ],
+    "document_title": "Wagtail demo bakery Locations",
+    "h1": "Locations",
+    "introduction": "You can find our fine bakeries in friendly cities all over the world.",
+    "items": [
+      {
+        "address": "Skagabraut 43, 300 Akranes, Iceland",
+        "href": "/locations/akranes/",
+        "img": {
+          "alt": "Akranes",
+          "fetched_size": [
+            660,
+            270
+          ],
+          "size": [
+            660,
+            270
+          ]
+        },
+        "map_link": "https://google.com/maps/?q=64.3214253,-22.0674947",
+        "map_link_text": "Map",
+        "title": "Akranes"
+      },
+      {
+        "address": "Hof 2, Lækjarhús, 785 Öræfi, Iceland",
+        "href": "/locations/new-york/",
+        "img": {
+          "alt": "Glacier descending near Hof",
+          "fetched_size": [
+            660,
+            270
+          ],
+          "size": [
+            660,
+            270
+          ]
+        },
+        "map_link": "https://google.com/maps/?q=63.9095213,-16.7093877",
+        "map_link_text": "Map",
+        "title": "Hof"
+      },
+      {
+        "address": "Hafnarbraut, 780 Höfn í Hornafirði, Iceland",
+        "href": "/locations/hofn/",
+        "img": {
+          "alt": "Höfn from above",
+          "fetched_size": [
+            660,
+            270
+          ],
+          "size": [
+            660,
+            270
+          ]
+        },
+        "map_link": "https://google.com/maps/?q=64.2518583,-15.2037097",
+        "map_link_text": "Map",
+        "title": "Höfn"
+      },
+      {
+        "address": "Laugavegur 36, 101 Reykjavík, Iceland",
+        "href": "/locations/reykjavik/",
+        "img": {
+          "alt": "Image by Sverrir Thorolfsson",
+          "fetched_size": [
+            660,
+            270
+          ],
+          "size": [
+            660,
+            270
+          ]
+        },
+        "map_link": "https://google.com/maps/?q=64.144018, -21.950953",
+        "map_link_text": "Map",
+        "title": "Reykjavik"
+      },
+      {
+        "address": "Eyravegur, 800 Selfoss, Iceland",
+        "href": "/locations/wellington/",
+        "img": {
+          "alt": "Image by Ævar Guðmundsson",
+          "fetched_size": [
+            660,
+            270
+          ],
+          "size": [
+            660,
+            270
+          ]
+        },
+        "map_link": "https://google.com/maps/?q=63.9375899, -21.0419085",
+        "map_link_text": "Map",
+        "title": "Selfoss"
+      },
+      {
+        "address": "Klettsvegi 1, 870 Vík, Iceland",
+        "href": "/locations/london/",
+        "img": {
+          "alt": "Old buildings above Vik",
+          "fetched_size": [
+            660,
+            270
+          ],
+          "size": [
+            660,
+            270
+          ]
+        },
+        "map_link": "https://google.com/maps/?q=63.419061,-19.0064982",
+        "map_link_text": "Map",
+        "title": "Vik"
+      }
+    ]
+  },
+  "locations": [
+    {
+      "db_hours": [
+        [
+          "MON",
+          "09:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "TUES",
+          "09:00:00",
+          "20:00:00",
+          false
+        ],
+        [
+          "WED",
+          "06:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "THUR",
+          "09:00:00",
+          "22:00:00",
+          false
+        ],
+        [
+          "FRI",
+          "09:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "SAT",
+          "09:00:00",
+          "13:00:00",
+          false
+        ],
+        [
+          "SUN",
+          null,
+          null,
+          true
+        ]
+      ],
+      "db_lat_long": "64.3214253,-22.0674947",
+      "detail": {
+        "address_lines": [
+          "Skagabraut 43,",
+          "300 Akranes,",
+          "Iceland"
+        ],
+        "body_fragments": [
+          "Gingerbread jujubes pudding lollipop cake sweet pudding biscuit. Dessert sweet roll gummies. Pudding jujubes powder macaroon. Lollipop sweet roll jelly-o tiramisu chupa chups marzipan tart cookie. Macaroon tootsie roll lemon drops. Fruitcake macaroon liquorice bonbon chocolate bar caramels donut pastry. Wafer candy canes jujubes powder gummi bears candy canes biscuit pastry oat cake. Halvah pastry lemon drops gummi bears lemon drops powder. Tart lollipop bonbon apple pie sugar plum gummies cake.",
+          "Soufflé sweet roll caramels toffee. Ice cream cotton candy jelly-o sweet roll sugar plum dessert chupa chups. Dragée ice cream chocolate cake candy canes sugar plum pudding cheesecake. Tart jelly beans liquorice ice cream gummi bears lollipop tiramisu. Ice cream pie sweet roll liquorice. Tiramisu jujubes lollipop chocolate tiramisu. Cotton candy jelly cake lemon drops lollipop. Tootsie roll chocolate bar jelly-o cookie wafer cookie toffee pastry. Sugar plum chocolate bar jelly beans gummies jujubes sweet chocolate cake."
+        ],
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Locations",
+            "/locations/"
+          ],
+          [
+            "Akranes",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Akranes",
+        "h1": "Akranes",
+        "hero_fetched_size": [
+          1200,
+          376
+        ],
+        "hours_datetime_attrs": [
+          "MON: 09:00 - 18:00 UTC",
+          "TUES: 09:00 - 20:00 UTC",
+          "WED: 06:00 - 18:00 UTC",
+          "THUR: 09:00 - 22:00 UTC",
+          "FRI: 09:00 - 18:00 UTC",
+          "SAT: 09:00 - 13:00 UTC",
+          "SUN: -- - -- UTC"
+        ],
+        "hours_text": "MON: 9 a.m. - 6 p.m. TUES: 9 a.m. - 8 p.m. WED: 6 a.m. - 6 p.m. THUR: 9 a.m. - 10 p.m. FRI: 9 a.m. - 6 p.m. SAT: 9 a.m. - 1 p.m. SUN: Closed",
+        "introduction": "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o macaroon tootsie roll ice cream. Biscuit caramels apple pie. Marshmallow lollipop gingerbread chocolate powder ice cream tootsie roll.",
+        "map_lat": "64.3214253",
+        "map_lng": "-22.0674947",
+        "map_marker_title": "Akranes",
+        "map_script_src": "https://maps.googleapis.com/maps/api/js?key=<GOOGLE_MAP_API_KEY>&callback=initMap"
+      },
+      "href": "/locations/akranes/",
+      "slug": "akranes",
+      "title": "Akranes"
+    },
+    {
+      "db_hours": [
+        [
+          "MON",
+          "08:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "TUES",
+          "08:00:00",
+          "20:00:00",
+          false
+        ],
+        [
+          "WED",
+          "08:00:00",
+          "20:00:00",
+          false
+        ],
+        [
+          "THUR",
+          "08:00:00",
+          "17:00:00",
+          false
+        ],
+        [
+          "FRI",
+          "08:00:00",
+          "17:00:00",
+          false
+        ],
+        [
+          "SAT",
+          null,
+          null,
+          true
+        ],
+        [
+          "SUN",
+          null,
+          null,
+          true
+        ]
+      ],
+      "db_lat_long": "63.9095213,-16.7093877",
+      "detail": {
+        "address_lines": [
+          "Hof 2,",
+          "Lækjarhús,",
+          "785 Öræfi,",
+          "Iceland"
+        ],
+        "body_fragments": [
+          "Chocolate bar I love marzipan chupa chups soufflé chocolate bar. Biscuit caramels lollipop cookie. Macaroon I love tart pudding topping I love. Jujubes macaroon gummies pudding icing cake pastry. Candy canes candy chocolate cake I love chocolate carrot cake halvah. I love croissant I love donut. Chocolate sweet chocolate cake cotton candy soufflé caramels pie tiramisu I love. Lemon drops topping caramels. Pudding candy cotton candy gingerbread jelly beans jelly-o tiramisu cotton candy soufflé. Cake bear claw cupcake pastry gummi bears cake.",
+          "Never say no to more",
+          "Muffin wafer chocolate cake bonbon icing chupa chups cupcake. Pudding dragée soufflé icing caramels chupa chups sweet muffin. Pastry fruitcake pastry dessert chupa chups. Sugar plum wafer chupa chups tootsie roll candy chocolate bar soufflé sesame snaps jelly-o. Dessert macaroon jelly fruitcake jujubes marshmallow cake. Gummies soufflé cotton candy candy pastry powder topping muffin cotton candy. I love jelly beans I love I love chocolate cake fruitcake oat cake dragée dessert.",
+          "Chupa chups marzipan pie caramels cotton candy jelly-o. Pie sweet cake soufflé apple pie cake. Chocolate cake chupa chups bear claw cotton candy. I love marshmallow chocolate sweet I love. Dragée donut cotton candy jujubes ice cream. Marshmallow gummies gingerbread marzipan. Caramels tootsie roll cake. Macaroon chocolate liquorice ice cream. Candy biscuit chupa chups chocolate cake cake danish. Sesame snaps I love macaroon cupcake bear claw chocolate cake I love candy canes."
+        ],
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Locations",
+            "/locations/"
+          ],
+          [
+            "Hof",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Hof",
+        "h1": "Hof",
+        "hero_fetched_size": [
+          1200,
+          375
+        ],
+        "hours_datetime_attrs": [
+          "MON: 08:00 - 18:00 UTC",
+          "TUES: 08:00 - 20:00 UTC",
+          "WED: 08:00 - 20:00 UTC",
+          "THUR: 08:00 - 17:00 UTC",
+          "FRI: 08:00 - 17:00 UTC",
+          "SAT: -- - -- UTC",
+          "SUN: -- - -- UTC"
+        ],
+        "hours_text": "MON: 8 a.m. - 6 p.m. TUES: 8 a.m. - 8 p.m. WED: 8 a.m. - 8 p.m. THUR: 8 a.m. - 5 p.m. FRI: 8 a.m. - 5 p.m. SAT: Closed SUN: Closed",
+        "introduction": "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa chups bonbon cake pie caramels. Pie gingerbread cake caramels chocolate cake tiramisu wafer.",
+        "map_lat": "63.9095213",
+        "map_lng": "-16.7093877",
+        "map_marker_title": "Hof",
+        "map_script_src": "https://maps.googleapis.com/maps/api/js?key=<GOOGLE_MAP_API_KEY>&callback=initMap"
+      },
+      "href": "/locations/new-york/",
+      "slug": "new-york",
+      "title": "Hof"
+    },
+    {
+      "db_hours": [
+        [
+          "MON",
+          "09:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "TUES",
+          "09:00:00",
+          "20:00:00",
+          false
+        ],
+        [
+          "WED",
+          "06:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "THUR",
+          "09:00:00",
+          "22:00:00",
+          false
+        ],
+        [
+          "FRI",
+          "09:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "SAT",
+          "09:00:00",
+          "13:00:00",
+          false
+        ],
+        [
+          "SUN",
+          null,
+          null,
+          true
+        ]
+      ],
+      "db_lat_long": "64.2518583,-15.2037097",
+      "detail": {
+        "address_lines": [
+          "Hafnarbraut,",
+          "780 Höfn í Hornafirði,",
+          "Iceland"
+        ],
+        "body_fragments": [
+          "Gingerbread jujubes pudding lollipop cake sweet pudding biscuit. Dessert sweet roll gummies. Pudding jujubes powder macaroon. Lollipop sweet roll jelly-o tiramisu chupa chups marzipan tart cookie. Macaroon tootsie roll lemon drops. Fruitcake macaroon liquorice bonbon chocolate bar caramels donut pastry. Wafer candy canes jujubes powder gummi bears candy canes biscuit pastry oat cake. Halvah pastry lemon drops gummi bears lemon drops powder. Tart lollipop bonbon apple pie sugar plum gummies cake.",
+          "Soufflé sweet roll caramels toffee. Ice cream cotton candy jelly-o sweet roll sugar plum dessert chupa chups. Dragée ice cream chocolate cake candy canes sugar plum pudding cheesecake. Tart jelly beans liquorice ice cream gummi bears lollipop tiramisu. Ice cream pie sweet roll liquorice. Tiramisu jujubes lollipop chocolate tiramisu. Cotton candy jelly cake lemon drops lollipop. Tootsie roll chocolate bar jelly-o cookie wafer cookie toffee pastry. Sugar plum chocolate bar jelly beans gummies jujubes sweet chocolate cake."
+        ],
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Locations",
+            "/locations/"
+          ],
+          [
+            "Höfn",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Höfn",
+        "h1": "Höfn",
+        "hero_fetched_size": [
+          1200,
+          376
+        ],
+        "hours_datetime_attrs": [
+          "MON: 09:00 - 18:00 UTC",
+          "TUES: 09:00 - 20:00 UTC",
+          "WED: 06:00 - 18:00 UTC",
+          "THUR: 09:00 - 22:00 UTC",
+          "FRI: 09:00 - 18:00 UTC",
+          "SAT: 09:00 - 13:00 UTC",
+          "SUN: -- - -- UTC"
+        ],
+        "hours_text": "MON: 9 a.m. - 6 p.m. TUES: 9 a.m. - 8 p.m. WED: 6 a.m. - 6 p.m. THUR: 9 a.m. - 10 p.m. FRI: 9 a.m. - 6 p.m. SAT: 9 a.m. - 1 p.m. SUN: Closed",
+        "introduction": "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o macaroon tootsie roll ice cream. Biscuit caramels apple pie. Marshmallow lollipop gingerbread chocolate powder ice cream tootsie roll.",
+        "map_lat": "64.2518583",
+        "map_lng": "-15.2037097",
+        "map_marker_title": "Höfn",
+        "map_script_src": "https://maps.googleapis.com/maps/api/js?key=<GOOGLE_MAP_API_KEY>&callback=initMap"
+      },
+      "href": "/locations/hofn/",
+      "slug": "hofn",
+      "title": "Höfn"
+    },
+    {
+      "db_hours": [
+        [
+          "MON",
+          "09:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "TUES",
+          "09:00:00",
+          "20:00:00",
+          false
+        ],
+        [
+          "WED",
+          "06:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "THUR",
+          "09:00:00",
+          "22:00:00",
+          false
+        ],
+        [
+          "FRI",
+          "09:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "SAT",
+          "09:00:00",
+          "13:00:00",
+          false
+        ],
+        [
+          "SUN",
+          null,
+          null,
+          true
+        ]
+      ],
+      "db_lat_long": "64.144018, -21.950953",
+      "detail": {
+        "address_lines": [
+          "Laugavegur 36,",
+          "101 Reykjavík,",
+          "Iceland"
+        ],
+        "body_fragments": [
+          "Gingerbread jujubes pudding lollipop cake sweet pudding biscuit. Dessert sweet roll gummies. Pudding jujubes powder macaroon. Lollipop sweet roll jelly-o tiramisu chupa chups marzipan tart cookie. Macaroon tootsie roll lemon drops. Fruitcake macaroon liquorice bonbon chocolate bar caramels donut pastry. Wafer candy canes jujubes powder gummi bears candy canes biscuit pastry oat cake. Halvah pastry lemon drops gummi bears lemon drops powder. Tart lollipop bonbon apple pie sugar plum gummies cake.",
+          "Soufflé sweet roll caramels toffee. Ice cream cotton candy jelly-o sweet roll sugar plum dessert chupa chups. Dragée ice cream chocolate cake candy canes sugar plum pudding cheesecake. Tart jelly beans liquorice ice cream gummi bears lollipop tiramisu. Ice cream pie sweet roll liquorice. Tiramisu jujubes lollipop chocolate tiramisu. Cotton candy jelly cake lemon drops lollipop. Tootsie roll chocolate bar jelly-o cookie wafer cookie toffee pastry. Sugar plum chocolate bar jelly beans gummies jujubes sweet chocolate cake."
+        ],
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Locations",
+            "/locations/"
+          ],
+          [
+            "Reykjavik",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Reykjavik",
+        "h1": "Reykjavik",
+        "hero_fetched_size": [
+          992,
+          311
+        ],
+        "hours_datetime_attrs": [
+          "MON: 09:00 - 18:00 UTC",
+          "TUES: 09:00 - 20:00 UTC",
+          "WED: 06:00 - 18:00 UTC",
+          "THUR: 09:00 - 22:00 UTC",
+          "FRI: 09:00 - 18:00 UTC",
+          "SAT: 09:00 - 13:00 UTC",
+          "SUN: -- - -- UTC"
+        ],
+        "hours_text": "MON: 9 a.m. - 6 p.m. TUES: 9 a.m. - 8 p.m. WED: 6 a.m. - 6 p.m. THUR: 9 a.m. - 10 p.m. FRI: 9 a.m. - 6 p.m. SAT: 9 a.m. - 1 p.m. SUN: Closed",
+        "introduction": "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o macaroon tootsie roll ice cream. Biscuit caramels apple pie. Marshmallow lollipop gingerbread chocolate powder ice cream tootsie roll.",
+        "map_lat": "64.144018",
+        "map_lng": "-21.950953",
+        "map_marker_title": "Reykjavik",
+        "map_script_src": "https://maps.googleapis.com/maps/api/js?key=<GOOGLE_MAP_API_KEY>&callback=initMap"
+      },
+      "href": "/locations/reykjavik/",
+      "slug": "reykjavik",
+      "title": "Reykjavik"
+    },
+    {
+      "db_hours": [
+        [
+          "MON",
+          "08:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "TUES",
+          null,
+          null,
+          true
+        ],
+        [
+          "WED",
+          "09:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "THUR",
+          "09:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "FRI",
+          "09:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "SAT",
+          "07:00:00",
+          "13:00:00",
+          false
+        ],
+        [
+          "SUN",
+          null,
+          null,
+          true
+        ]
+      ],
+      "db_lat_long": "63.9375899, -21.0419085",
+      "detail": {
+        "address_lines": [
+          "Eyravegur,",
+          "800 Selfoss,",
+          "Iceland"
+        ],
+        "body_fragments": [
+          "Jelly-o marzipan fruitcake. Candy marshmallow candy canes macaroon marshmallow marshmallow sesame snaps. Cookie croissant wafer jelly beans. Bonbon sesame snaps danish chocolate bar. Pudding marzipan tootsie roll lollipop sesame snaps soufflé fruitcake. Tootsie roll jujubes cookie chocolate topping cupcake. Pudding cake gummies chupa chups jelly beans gingerbread sesame snaps gummi bears gummies. Chocolate chupa chups jelly candy canes carrot cake croissant ice cream. Bonbon sugar plum jelly beans cake tiramisu. Carrot cake gummies carrot cake macaroon wafer cake cupcake.",
+          "Jelly-o candy canes macaroon chocolate cake cheesecake cake lollipop cookie. Halvah candy topping sugar plum topping sesame snaps cotton candy topping. Sesame snaps brownie chocolate cake. Lemon drops sweet roll cookie dragée chocolate bar sugar plum jelly-o. Liquorice toffee jujubes chocolate cake cheesecake biscuit. Marshmallow chocolate bar oat cake wafer soufflé brownie fruitcake. Oat cake icing cheesecake liquorice caramels.",
+          "An awesome heading",
+          "Brownie marzipan marshmallow tart pudding carrot cake. Cheesecake jelly beans gingerbread lollipop. Marshmallow tiramisu jelly beans apple pie gingerbread candy bonbon carrot cake. Pastry candy gummies danish pudding topping. Tart jelly-o chocolate wafer pastry brownie chocolate bar oat cake. Cookie sugar plum liquorice jelly beans. Sweet jujubes candy canes sweet chocolate chocolate cookie chocolate cookie. Cookie pudding toffee tart."
+        ],
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Locations",
+            "/locations/"
+          ],
+          [
+            "Selfoss",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Selfoss",
+        "h1": "Selfoss",
+        "hero_fetched_size": [
+          1400,
+          438
+        ],
+        "hours_datetime_attrs": [
+          "MON: 08:00 - 18:00 UTC",
+          "TUES: -- - -- UTC",
+          "WED: 09:00 - 18:00 UTC",
+          "THUR: 09:00 - 18:00 UTC",
+          "FRI: 09:00 - 18:00 UTC",
+          "SAT: 07:00 - 13:00 UTC",
+          "SUN: -- - -- UTC"
+        ],
+        "hours_text": "MON: 8 a.m. - 6 p.m. TUES: Closed WED: 9 a.m. - 6 p.m. THUR: 9 a.m. - 6 p.m. FRI: 9 a.m. - 6 p.m. SAT: 7 a.m. - 1 p.m. SUN: Closed",
+        "introduction": "Gummies dessert cake pastry jujubes cotton candy apple pie chocolate bar muffin. Bonbon soufflé icing brownie cheesecake candy canes. Sesame snaps chocolate pudding soufflé powder pastry pastry jelly beans. Chocolate cake caramels gingerbread bear claw gingerbread jelly-o.",
+        "map_lat": "63.9375899",
+        "map_lng": "-21.0419085",
+        "map_marker_title": "Selfoss",
+        "map_script_src": "https://maps.googleapis.com/maps/api/js?key=<GOOGLE_MAP_API_KEY>&callback=initMap"
+      },
+      "href": "/locations/wellington/",
+      "slug": "wellington",
+      "title": "Selfoss"
+    },
+    {
+      "db_hours": [
+        [
+          "MON",
+          "06:00:00",
+          "20:00:00",
+          false
+        ],
+        [
+          "TUES",
+          "05:00:00",
+          "21:00:00",
+          false
+        ],
+        [
+          "WED",
+          "08:00:00",
+          "18:00:00",
+          false
+        ],
+        [
+          "THUR",
+          "07:00:00",
+          "19:00:00",
+          false
+        ],
+        [
+          "FRI",
+          null,
+          null,
+          true
+        ],
+        [
+          "SAT",
+          "07:00:00",
+          "19:00:00",
+          false
+        ],
+        [
+          "SUN",
+          "09:00:00",
+          "12:00:00",
+          false
+        ]
+      ],
+      "db_lat_long": "63.419061,-19.0064982",
+      "detail": {
+        "address_lines": [
+          "Klettsvegi 1,",
+          "870 Vík,",
+          "Iceland"
+        ],
+        "body_fragments": [
+          "Cupcake ipsum dolor sit. Amet cake bear claw cheesecake marshmallow donut topping. Bonbon tootsie roll tiramisu dragée. Sweet macaroon gummies tootsie roll toffee cupcake jujubes gingerbread. Chocolate bar cupcake danish muffin donut cookie soufflé carrot cake. Cake cake macaroon muffin sesame snaps marzipan apple pie cheesecake.",
+          "Now with sugar",
+          "Chocolate caramels cupcake jelly beans icing gummi bears fruitcake gingerbread. Cupcake dragée tootsie roll cheesecake chocolate. Jelly lemon drops lemon drops chocolate. Sesame snaps chocolate bar cheesecake tiramisu gummi bears sweet sesame snaps wafer. Pie cake macaroon sugar plum toffee icing. Bonbon sweet roll cupcake sesame snaps toffee candy fruitcake.",
+          "Cupcake cupcake soufflé jelly beans chocolate cake lemon drops. Dessert chocolate bar cotton candy. Pastry icing oat cake wafer. Marshmallow topping gummies cotton candy cake gingerbread. Donut macaroon carrot cake. Pie candy canes cupcake powder marzipan. Sweet oat cake jelly beans apple pie ice cream. Brownie caramels chupa chups marzipan. Biscuit biscuit croissant fruitcake pastry pastry."
+        ],
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Locations",
+            "/locations/"
+          ],
+          [
+            "Vik",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Vik",
+        "h1": "Vik",
+        "hero_fetched_size": [
+          1400,
+          439
+        ],
+        "hours_datetime_attrs": [
+          "MON: 06:00 - 20:00 UTC",
+          "TUES: 05:00 - 21:00 UTC",
+          "WED: 08:00 - 18:00 UTC",
+          "THUR: 07:00 - 19:00 UTC",
+          "FRI: -- - -- UTC",
+          "SAT: 07:00 - 19:00 UTC",
+          "SUN: 09:00 - 12:00 UTC"
+        ],
+        "hours_text": "MON: 6 a.m. - 8 p.m. TUES: 5 a.m. - 9 p.m. WED: 8 a.m. - 6 p.m. THUR: 7 a.m. - 7 p.m. FRI: Closed SAT: 7 a.m. - 7 p.m. SUN: 9 a.m. - noon",
+        "introduction": "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow tiramisu powder cotton candy topping. Apple pie tiramisu marshmallow sesame snaps.",
+        "map_lat": "63.419061",
+        "map_lng": "-19.0064982",
+        "map_marker_title": "Vik",
+        "map_script_src": "https://maps.googleapis.com/maps/api/js?key=<GOOGLE_MAP_API_KEY>&callback=initMap"
+      },
+      "href": "/locations/london/",
+      "slug": "london",
+      "title": "Vik"
+    }
+  ],
+  "statuses": {
+    "/home/locations/": 404,
+    "/locations/": 200,
+    "/locations/new-york/": 200,
+    "/locations/nonexistent/": 404
+  }
+}

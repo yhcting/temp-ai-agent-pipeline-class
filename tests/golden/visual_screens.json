@@ -1,0 +1,167 @@
+{
+  "chromium": "159.0.8154.6",
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "png_size": {
+    "about-desktop": [
+      1280,
+      1874
+    ],
+    "about-mobile": [
+      375,
+      1958
+    ],
+    "blog_index-desktop": [
+      1280,
+      1975
+    ],
+    "blog_index-mobile": [
+      375,
+      4198
+    ],
+    "blog_post-desktop": [
+      1280,
+      3164
+    ],
+    "blog_post-mobile": [
+      375,
+      3216
+    ],
+    "bread-desktop": [
+      1280,
+      1007
+    ],
+    "bread-mobile": [
+      375,
+      1300
+    ],
+    "breads_index-desktop": [
+      1280,
+      2001
+    ],
+    "breads_index-mobile": [
+      382,
+      3026
+    ],
+    "contact-desktop": [
+      1280,
+      1632
+    ],
+    "contact-mobile": [
+      375,
+      1564
+    ],
+    "gallery-desktop": [
+      1280,
+      3901
+    ],
+    "gallery-mobile": [
+      385,
+      3920
+    ],
+    "home-desktop": [
+      1280,
+      3658
+    ],
+    "home-mobile": [
+      385,
+      6566
+    ],
+    "location-desktop": [
+      1295,
+      2423
+    ],
+    "location-mobile": [
+      390,
+      2592
+    ],
+    "locations_index-desktop": [
+      1280,
+      2440
+    ],
+    "locations_index-mobile": [
+      375,
+      3437
+    ],
+    "not_found-desktop": [
+      1280,
+      800
+    ],
+    "not_found-mobile": [
+      375,
+      800
+    ],
+    "search-desktop": [
+      1280,
+      800
+    ],
+    "search-mobile": [
+      375,
+      800
+    ]
+  },
+  "screens": [
+    {
+      "name": "home",
+      "path": "/"
+    },
+    {
+      "name": "blog_index",
+      "path": "/blog/"
+    },
+    {
+      "name": "blog_post",
+      "path": "/blog/wild-yeast/"
+    },
+    {
+      "name": "breads_index",
+      "path": "/breads/"
+    },
+    {
+      "name": "bread",
+      "path": "/breads/anadama-bread/"
+    },
+    {
+      "name": "locations_index",
+      "path": "/locations/"
+    },
+    {
+      "name": "location",
+      "path": "/locations/reykjavik/"
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/"
+    },
+    {
+      "name": "about",
+      "path": "/about/"
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/"
+    },
+    {
+      "name": "search",
+      "path": "/search/?q=bread"
+    },
+    {
+      "name": "not_found",
+      "path": "/test404/"
+    }
+  ],
+  "shooting": "전체 페이지, deviceScaleFactor 1, locale en-US, reduced_motion, 외부 요청 차단, 매장 영업 문구 고정(open)",
+  "viewports": {
+    "desktop": {
+      "height": 800,
+      "width": 1280
+    },
+    "mobile": {
+      "height": 800,
+      "width": 375
+    }
+  }
+}

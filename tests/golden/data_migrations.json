@@ -1,0 +1,234 @@
+{
+  "applied": {
+    "admin": [
+      "0001_initial",
+      "0002_logentry_remove_auto_add",
+      "0003_logentry_add_action_flag_choices"
+    ],
+    "auth": [
+      "0001_initial",
+      "0002_alter_permission_name_max_length",
+      "0003_alter_user_email_max_length",
+      "0004_alter_user_username_opts",
+      "0005_alter_user_last_login_null",
+      "0006_require_contenttypes_0002",
+      "0007_alter_validators_add_error_messages",
+      "0008_alter_user_username_max_length",
+      "0009_alter_user_last_name_max_length",
+      "0010_alter_group_name_max_length",
+      "0011_update_proxy_permissions",
+      "0012_alter_user_first_name_max_length"
+    ],
+    "base": [
+      "0001_initial",
+      "0002_auto_20170329_0055",
+      "0003_auto_20170823_1127",
+      "0004_auto_20180522_1856",
+      "0005_formfield_clean_name",
+      "0006_char_field_remove_null"
+    ],
+    "blog": [
+      "0001_initial",
+      "0002_remove_blogindexpage_body",
+      "0003_auto_20170329_0055"
+    ],
+    "breads": [
+      "0001_initial",
+      "0002_remove_breadsindexpage_body",
+      "0003_auto_20170329_0055"
+    ],
+    "contenttypes": [
+      "0001_initial",
+      "0002_remove_content_type_name"
+    ],
+    "locations": [
+      "0001_initial",
+      "0002_remove_locationsindexpage_body",
+      "0003_auto_20170329_0055",
+      "0004_auto_20190912_1149"
+    ],
+    "sessions": [
+      "0001_initial"
+    ],
+    "simple_translation": [
+      "0001_initial"
+    ],
+    "taggit": [
+      "0001_initial",
+      "0002_auto_20150616_2121",
+      "0003_taggeditem_add_unique_index",
+      "0004_alter_taggeditem_content_type_alter_taggeditem_tag"
+    ],
+    "wagtailadmin": [
+      "0001_create_admin_access_permissions",
+      "0002_admin",
+      "0003_admin_managed"
+    ],
+    "wagtailcore": [
+      "0001_initial",
+      "0001_squashed_0016_change_page_url_path_to_text_field",
+      "0002_initial_data",
+      "0003_add_uniqueness_constraint_on_group_page_permission",
+      "0004_page_locked",
+      "0005_add_page_lock_permission_to_moderators",
+      "0006_add_lock_page_permission",
+      "0007_page_latest_revision_created_at",
+      "0008_populate_latest_revision_created_at",
+      "0009_remove_auto_now_add_from_pagerevision_created_at",
+      "0010_change_page_owner_to_null_on_delete",
+      "0011_page_first_published_at",
+      "0012_extend_page_slug_field",
+      "0013_update_golive_expire_help_text",
+      "0014_add_verbose_name",
+      "0015_add_more_verbose_names",
+      "0016_change_page_url_path_to_text_field",
+      "0017_change_edit_page_permission_description",
+      "0018_pagerevision_submitted_for_moderation_index",
+      "0019_verbose_names_cleanup",
+      "0020_add_index_on_page_first_published_at",
+      "0021_capitalizeverbose",
+      "0022_add_site_name",
+      "0023_alter_page_revision_on_delete_behaviour",
+      "0024_alter_page_content_type_on_delete_behaviour",
+      "0024_collection",
+      "0025_collection_initial_data",
+      "0026_group_collection_permission",
+      "0027_fix_collection_path_collation",
+      "0028_merge",
+      "0029_unicode_slugfield_dj19",
+      "0030_index_on_pagerevision_created_at",
+      "0031_add_page_view_restriction_types",
+      "0032_add_bulk_delete_page_permission",
+      "0033_remove_golive_expiry_help_text",
+      "0034_page_live_revision",
+      "0035_page_last_published_at",
+      "0036_populate_page_last_published_at",
+      "0037_set_page_owner_editable",
+      "0038_make_first_published_at_editable",
+      "0039_collectionviewrestriction",
+      "0040_page_draft_title",
+      "0041_group_collection_permissions_verbose_name_plural",
+      "0042_index_on_pagerevision_approved_go_live_at",
+      "0043_lock_fields",
+      "0044_add_unlock_grouppagepermission",
+      "0045_assign_unlock_grouppagepermission",
+      "0046_site_name_remove_null",
+      "0047_add_workflow_models",
+      "0048_add_default_workflows",
+      "0049_taskstate_finished_by",
+      "0050_workflow_rejected_to_needs_changes",
+      "0051_taskstate_comment",
+      "0052_pagelogentry",
+      "0053_locale_model",
+      "0054_initial_locale",
+      "0055_page_locale_fields",
+      "0056_page_locale_fields_populate",
+      "0057_page_locale_fields_notnull",
+      "0058_page_alias_of",
+      "0059_apply_collection_ordering",
+      "0060_fix_workflow_unique_constraint",
+      "0061_change_promote_tab_helpt_text_and_verbose_names",
+      "0062_comment_models_and_pagesubscription",
+      "0063_modellogentry",
+      "0064_log_timestamp_indexes",
+      "0065_log_entry_uuid",
+      "0066_collection_management_permissions"
+    ],
+    "wagtaildocs": [
+      "0001_initial",
+      "0002_initial_data",
+      "0003_add_verbose_names",
+      "0004_capitalizeverbose",
+      "0005_alter_uploaded_by_user_on_delete_action",
+      "0005_document_collection",
+      "0006_copy_document_permissions_to_collections",
+      "0007_merge",
+      "0008_document_file_size",
+      "0009_document_verbose_name_plural",
+      "0010_document_file_hash",
+      "0011_add_choose_permissions",
+      "0012_uploadeddocument"
+    ],
+    "wagtailembeds": [
+      "0001_initial",
+      "0002_add_verbose_names",
+      "0003_capitalizeverbose",
+      "0004_embed_verbose_name_plural",
+      "0005_specify_thumbnail_url_max_length",
+      "0006_add_embed_hash",
+      "0007_populate_hash",
+      "0008_allow_long_urls",
+      "0009_embed_cache_until"
+    ],
+    "wagtailforms": [
+      "0001_initial",
+      "0002_add_verbose_names",
+      "0003_capitalizeverbose",
+      "0004_add_verbose_name_plural"
+    ],
+    "wagtailimages": [
+      "0001_initial",
+      "0001_squashed_0021",
+      "0002_initial_data",
+      "0003_fix_focal_point_fields",
+      "0004_make_focal_point_key_not_nullable",
+      "0005_make_filter_spec_unique",
+      "0006_add_verbose_names",
+      "0007_image_file_size",
+      "0008_image_created_at_index",
+      "0009_capitalizeverbose",
+      "0010_change_on_delete_behaviour",
+      "0011_image_collection",
+      "0012_copy_image_permissions_to_collections",
+      "0013_make_rendition_upload_callable",
+      "0014_add_filter_spec_field",
+      "0015_fill_filter_spec_field",
+      "0016_deprecate_rendition_filter_relation",
+      "0017_reduce_focal_point_key_max_length",
+      "0018_remove_rendition_filter",
+      "0019_delete_filter",
+      "0020_add-verbose-name",
+      "0021_image_file_hash",
+      "0022_uploadedimage",
+      "0023_add_choose_permissions"
+    ],
+    "wagtailredirects": [
+      "0001_initial",
+      "0002_add_verbose_names",
+      "0003_make_site_field_editable",
+      "0004_set_unique_on_path_and_site",
+      "0005_capitalizeverbose",
+      "0006_redirect_increase_max_length",
+      "0007_add_autocreate_fields"
+    ],
+    "wagtailsearch": [
+      "0001_initial",
+      "0002_add_verbose_names",
+      "0003_remove_editors_pick",
+      "0004_querydailyhits_verbose_name_plural",
+      "0005_create_indexentry",
+      "0006_customise_indexentry"
+    ],
+    "wagtailsearchpromotions": [
+      "0001_initial",
+      "0002_capitalizeverbose"
+    ],
+    "wagtailusers": [
+      "0001_initial",
+      "0002_add_verbose_name_on_userprofile",
+      "0003_add_verbose_names",
+      "0004_capitalizeverbose",
+      "0005_make_related_name_wagtail_specific",
+      "0006_userprofile_prefered_language",
+      "0007_userprofile_current_time_zone",
+      "0008_userprofile_avatar",
+      "0009_userprofile_verbose_name_plural",
+      "0010_userprofile_updated_comments_notifications"
+    ]
+  },
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  }
+}

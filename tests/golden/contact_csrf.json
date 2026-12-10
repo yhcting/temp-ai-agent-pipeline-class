@@ -1,0 +1,11 @@
+{
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "landing_main_text": "Contact Us Thanks! We've received your message and will get back to you shortly.",
+  "status_with_token": 200,
+  "status_without_token": 403,
+  "submissions_added_total": 1
+}

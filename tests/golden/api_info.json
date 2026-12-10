@@ -1,0 +1,215 @@
+{
+  "_env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "raw_key_order": {
+    "/api/v2/documents/": {
+      "meta": [
+        "total_count"
+      ],
+      "top": [
+        "meta",
+        "items"
+      ]
+    },
+    "/api/v2/images/": {
+      "first_item": [
+        "id",
+        "meta",
+        "title"
+      ],
+      "first_item_meta": [
+        "type",
+        "detail_url",
+        "tags",
+        "download_url"
+      ],
+      "meta": [
+        "total_count"
+      ],
+      "top": [
+        "meta",
+        "items"
+      ]
+    },
+    "/api/v2/images/8/": {
+      "meta": [
+        "type",
+        "detail_url",
+        "tags",
+        "download_url"
+      ],
+      "top": [
+        "id",
+        "meta",
+        "title",
+        "width",
+        "height"
+      ]
+    },
+    "/api/v2/images/?fields=*&limit=20": {
+      "first_item": [
+        "id",
+        "meta",
+        "title",
+        "width",
+        "height"
+      ],
+      "first_item_meta": [
+        "type",
+        "detail_url",
+        "tags",
+        "download_url"
+      ],
+      "meta": [
+        "total_count"
+      ],
+      "top": [
+        "meta",
+        "items"
+      ]
+    },
+    "/api/v2/pages/": {
+      "first_item": [
+        "id",
+        "meta",
+        "title"
+      ],
+      "first_item_meta": [
+        "type",
+        "detail_url",
+        "html_url",
+        "slug",
+        "first_published_at",
+        "locale"
+      ],
+      "meta": [
+        "total_count"
+      ],
+      "top": [
+        "meta",
+        "items"
+      ]
+    },
+    "/api/v2/pages/62/": {
+      "meta": [
+        "type",
+        "detail_url",
+        "html_url",
+        "slug",
+        "show_in_menus",
+        "seo_title",
+        "search_description",
+        "first_published_at",
+        "alias_of",
+        "parent",
+        "locale"
+      ],
+      "top": [
+        "id",
+        "meta",
+        "title"
+      ]
+    },
+    "/api/v2/pages/?fields=*&limit=20": {
+      "first_item": [
+        "id",
+        "meta",
+        "title"
+      ],
+      "first_item_meta": [
+        "type",
+        "detail_url",
+        "html_url",
+        "slug",
+        "show_in_menus",
+        "seo_title",
+        "search_description",
+        "first_published_at",
+        "alias_of",
+        "locale"
+      ],
+      "meta": [
+        "total_count"
+      ],
+      "top": [
+        "meta",
+        "items"
+      ]
+    }
+  },
+  "response_headers": {
+    "/api/v2/documents/": {
+      "Allow": "GET, HEAD, OPTIONS",
+      "Content-Length": "65",
+      "Content-Type": "application/json",
+      "Cross-Origin-Opener-Policy": "same-origin",
+      "Referrer-Policy": "same-origin",
+      "Vary": "Accept, Cookie",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY"
+    },
+    "/api/v2/images/": {
+      "Allow": "GET, HEAD, OPTIONS",
+      "Content-Length": "6805",
+      "Content-Type": "application/json",
+      "Cross-Origin-Opener-Policy": "same-origin",
+      "Referrer-Policy": "same-origin",
+      "Vary": "Accept, Cookie",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY"
+    },
+    "/api/v2/images/8/": {
+      "Allow": "GET, HEAD, OPTIONS",
+      "Content-Length": "298",
+      "Content-Type": "application/json",
+      "Cross-Origin-Opener-Policy": "same-origin",
+      "Referrer-Policy": "same-origin",
+      "Vary": "Accept, Cookie",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY"
+    },
+    "/api/v2/images/?fields=*&limit=20": {
+      "Allow": "GET, HEAD, OPTIONS",
+      "Content-Length": "7886",
+      "Content-Type": "application/json",
+      "Cross-Origin-Opener-Policy": "same-origin",
+      "Referrer-Policy": "same-origin",
+      "Vary": "Accept, Cookie",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY"
+    },
+    "/api/v2/pages/": {
+      "Allow": "GET, HEAD, OPTIONS",
+      "Content-Length": "8800",
+      "Content-Type": "application/json",
+      "Cross-Origin-Opener-Policy": "same-origin",
+      "Referrer-Policy": "same-origin",
+      "Vary": "Accept, Cookie",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY"
+    },
+    "/api/v2/pages/62/": {
+      "Allow": "GET, HEAD, OPTIONS",
+      "Content-Length": "757",
+      "Content-Type": "application/json",
+      "Cross-Origin-Opener-Policy": "same-origin",
+      "Referrer-Policy": "same-origin",
+      "Vary": "Accept, Cookie",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY"
+    },
+    "/api/v2/pages/?fields=*&limit=20": {
+      "Allow": "GET, HEAD, OPTIONS",
+      "Content-Length": "11782",
+      "Content-Type": "application/json",
+      "Cross-Origin-Opener-Policy": "same-origin",
+      "Referrer-Policy": "same-origin",
+      "Vary": "Accept, Cookie",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY"
+    }
+  }
+}

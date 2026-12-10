@@ -1,0 +1,86 @@
+{
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "h1": [
+    "Blog"
+  ],
+  "messages": [],
+  "paginated": false,
+  "posts": [
+    {
+      "byline": "March 21, 2019 by Lightnin' Hopkins",
+      "href": "/blog/icelandic-baking/",
+      "summary": "Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through …",
+      "title": "The Great Icelandic Baking Show"
+    },
+    {
+      "byline": "Feb. 24, 2019 by Olivia Ava",
+      "href": "/blog/desserts-benefits/",
+      "summary": "A Boston cream pie is a yellow butter cake that is filled with custard or …",
+      "title": "Desserts with Benefits"
+    },
+    {
+      "byline": "Feb. 14, 2019 by Olivia Ava",
+      "href": "/blog/bread-circuses/",
+      "summary": "Baking is a method of cooking food that uses prolonged dry heat, normally in an …",
+      "title": "Bread and Circuses"
+    },
+    {
+      "byline": "Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+      "href": "/blog/joy-baking-soda/",
+      "summary": "During the early years of European settlement of the Americas, settlers and some groups of …",
+      "title": "The Joy of (Baking) Soda"
+    },
+    {
+      "byline": "Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+      "href": "/blog/sliced-bread/",
+      "summary": "Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to …",
+      "title": "The Greatest Thing Since Sliced Bread"
+    },
+    {
+      "byline": "Jan. 12, 2019 by Roberta Johnson",
+      "href": "/blog/wild-yeast/",
+      "summary": "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal …",
+      "title": "Tracking Wild Yeast"
+    }
+  ],
+  "status": 200,
+  "tag_links": [
+    {
+      "href": "/blog/tags/baking",
+      "text": "baking"
+    },
+    {
+      "href": "/blog/tags/dessert",
+      "text": "dessert"
+    },
+    {
+      "href": "/blog/tags/fermentation",
+      "text": "fermentation"
+    },
+    {
+      "href": "/blog/tags/fire",
+      "text": "fire"
+    },
+    {
+      "href": "/blog/tags/grain",
+      "text": "grain"
+    },
+    {
+      "href": "/blog/tags/sandwich",
+      "text": "sandwich"
+    },
+    {
+      "href": "/blog/tags/soda",
+      "text": "soda"
+    },
+    {
+      "href": "/blog/tags/yeast",
+      "text": "yeast"
+    }
+  ],
+  "title": "Wagtail demo bakery Wagtail Bakeries Blog"
+}

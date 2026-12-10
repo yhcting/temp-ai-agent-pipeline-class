@@ -1,0 +1,49 @@
+{
+  "browser_payload": {
+    "body": "Filled in a real browser.",
+    "purpose": "Feedback",
+    "subject": "Browser e2e",
+    "your_email": "e2e@example.com",
+    "your_name": "Playwright Tester"
+  },
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "follow_chain": [],
+  "follow_status": 200,
+  "landing_has_form": false,
+  "landing_main_text": "Contact Us Thanks! We've received your message and will get back to you shortly.",
+  "location": null,
+  "mail": {
+    "alternatives": 0,
+    "bcc": [],
+    "body": "Subject: 빵 주문 문의 (Order)\nYour Name: 김하늘\nYour Email: haneul@example.com\nPurpose: Question\nBody: 첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+    "cc": [],
+    "content_subtype": "plain",
+    "count": 1,
+    "from": "you@example.com",
+    "subject": "Contact message from Wagtail Demo site",
+    "to": [
+      "us@example.com"
+    ]
+  },
+  "saved_form_data": {
+    "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+    "purpose": "Question",
+    "subject": "빵 주문 문의 (Order)",
+    "your_email": "haneul@example.com",
+    "your_name": "김하늘"
+  },
+  "saved_page": "/home/contact-us/",
+  "status": 200,
+  "submissions_added": 1,
+  "valid_payload": {
+    "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+    "purpose": "Question",
+    "subject": "빵 주문 문의 (Order)",
+    "your_email": "haneul@example.com",
+    "your_name": "김하늘"
+  }
+}

@@ -1,0 +1,1327 @@
+{
+  "crawl_rule": "홈에서 시작해 같은 사이트 안의 a[href] 중 \"/\"로 시작하는 경로를 따라간다(쿼리·#는 뗀다). /media/ /static/ /admin/ /django-admin/ /documents/ /api/ /__debug__/ /favicon.ico 는 따라가지 않는다. 리다이렉트는 따라가며, 값은 경로별 {최종 응답 코드, 최종 경로}.",
+  "destinations": {
+    "/about/": {
+      "h1": "About",
+      "status": 200,
+      "title": "Wagtail demo bakery About"
+    },
+    "/blog/": {
+      "h1": "Blog",
+      "status": 200,
+      "title": "Wagtail demo bakery Wagtail Bakeries Blog"
+    },
+    "/breads/": {
+      "h1": "Breads",
+      "status": 200,
+      "title": "Wagtail demo bakery Breads"
+    },
+    "/contact-us/": {
+      "h1": "Contact Us",
+      "status": 200,
+      "title": "Wagtail demo bakery Contact Us"
+    },
+    "/gallery/": {
+      "h1": "Gallery",
+      "status": 200,
+      "title": "Wagtail demo bakery Gallery"
+    },
+    "/locations/": {
+      "h1": "Locations",
+      "status": 200,
+      "title": "Wagtail demo bakery Locations"
+    }
+  },
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "home": {
+    "h1": "Welcome to the Wagtail Bakery!",
+    "status": 200,
+    "title": "Wagtail demo bakery Home"
+  },
+  "live_pages_not_reachable": [],
+  "logo": [
+    [
+      "The Wagtail Bakery",
+      "/"
+    ]
+  ],
+  "menu": [
+    [
+      "Breads",
+      "/breads/"
+    ],
+    [
+      "Locations",
+      "/locations/"
+    ],
+    [
+      "Blog",
+      "/blog/"
+    ],
+    [
+      "Gallery",
+      "/gallery/"
+    ],
+    [
+      "Contact Us",
+      "/contact-us/"
+    ],
+    [
+      "About",
+      "/about/"
+    ]
+  ],
+  "note": "메뉴는 홈 렌더링에서 캡처. pages_menu는 라이브 페이지 전체와 404 화면의 메뉴·로고(홈과 같아야 함).",
+  "pages_menu": {
+    "/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/about/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/bread-circuses/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/desserts-benefits/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/icelandic-baking/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/joy-baking-soda/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/sliced-bread/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/wild-yeast/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/anadama-bread/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/anpan/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/appam-hoppers/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/arepa/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/bagel/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/baguette-french-stick-french-bread/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/bammy/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/bazin/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/bhakri/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/black-bread/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/bolani/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/contact-us/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/gallery/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/locations/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/locations/akranes/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/locations/hofn/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/locations/london/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/locations/new-york/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/locations/reykjavik/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/locations/wellington/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/test404/": {
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ],
+      "status": 200
+    },
+    "/this-page-does-not-exist/": {
+      "debug": false,
+      "logo": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ]
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ],
+      "status": 404
+    }
+  },
+  "reachable_from_home": {
+    "/": {
+      "final": "/",
+      "status": 200
+    },
+    "/about/": {
+      "final": "/about/",
+      "status": 200
+    },
+    "/blog/": {
+      "final": "/blog/",
+      "status": 200
+    },
+    "/blog/bread-circuses/": {
+      "final": "/blog/bread-circuses/",
+      "status": 200
+    },
+    "/blog/desserts-benefits/": {
+      "final": "/blog/desserts-benefits/",
+      "status": 200
+    },
+    "/blog/icelandic-baking/": {
+      "final": "/blog/icelandic-baking/",
+      "status": 200
+    },
+    "/blog/joy-baking-soda/": {
+      "final": "/blog/joy-baking-soda/",
+      "status": 200
+    },
+    "/blog/sliced-bread/": {
+      "final": "/blog/sliced-bread/",
+      "status": 200
+    },
+    "/blog/tags/baking": {
+      "final": "/blog/tags/baking/",
+      "status": 200
+    },
+    "/blog/tags/dessert": {
+      "final": "/blog/tags/dessert/",
+      "status": 200
+    },
+    "/blog/tags/fermentation": {
+      "final": "/blog/tags/fermentation/",
+      "status": 200
+    },
+    "/blog/tags/fire": {
+      "final": "/blog/tags/fire/",
+      "status": 200
+    },
+    "/blog/tags/grain": {
+      "final": "/blog/tags/grain/",
+      "status": 200
+    },
+    "/blog/tags/sandwich": {
+      "final": "/blog/tags/sandwich/",
+      "status": 200
+    },
+    "/blog/tags/soda": {
+      "final": "/blog/tags/soda/",
+      "status": 200
+    },
+    "/blog/tags/yeast": {
+      "final": "/blog/tags/yeast/",
+      "status": 200
+    },
+    "/blog/wild-yeast/": {
+      "final": "/blog/wild-yeast/",
+      "status": 200
+    },
+    "/breads/": {
+      "final": "/breads/",
+      "status": 200
+    },
+    "/breads/anadama-bread/": {
+      "final": "/breads/anadama-bread/",
+      "status": 200
+    },
+    "/breads/anpan/": {
+      "final": "/breads/anpan/",
+      "status": 200
+    },
+    "/breads/appam-hoppers/": {
+      "final": "/breads/appam-hoppers/",
+      "status": 200
+    },
+    "/breads/arepa/": {
+      "final": "/breads/arepa/",
+      "status": 200
+    },
+    "/breads/bagel/": {
+      "final": "/breads/bagel/",
+      "status": 200
+    },
+    "/breads/baguette-french-stick-french-bread/": {
+      "final": "/breads/baguette-french-stick-french-bread/",
+      "status": 200
+    },
+    "/breads/bammy/": {
+      "final": "/breads/bammy/",
+      "status": 200
+    },
+    "/breads/bazin/": {
+      "final": "/breads/bazin/",
+      "status": 200
+    },
+    "/breads/bhakri/": {
+      "final": "/breads/bhakri/",
+      "status": 200
+    },
+    "/breads/black-bread/": {
+      "final": "/breads/black-bread/",
+      "status": 200
+    },
+    "/breads/bolani/": {
+      "final": "/breads/bolani/",
+      "status": 200
+    },
+    "/contact-us/": {
+      "final": "/contact-us/",
+      "status": 200
+    },
+    "/gallery/": {
+      "final": "/gallery/",
+      "status": 200
+    },
+    "/locations/": {
+      "final": "/locations/",
+      "status": 200
+    },
+    "/locations/akranes/": {
+      "final": "/locations/akranes/",
+      "status": 200
+    },
+    "/locations/hofn/": {
+      "final": "/locations/hofn/",
+      "status": 200
+    },
+    "/locations/london/": {
+      "final": "/locations/london/",
+      "status": 200
+    },
+    "/locations/new-york/": {
+      "final": "/locations/new-york/",
+      "status": 200
+    },
+    "/locations/reykjavik/": {
+      "final": "/locations/reykjavik/",
+      "status": 200
+    },
+    "/locations/wellington/": {
+      "final": "/locations/wellington/",
+      "status": 200
+    }
+  },
+  "submenu_count_in_seed": 0
+}

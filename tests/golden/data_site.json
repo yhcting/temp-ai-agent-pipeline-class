@@ -1,0 +1,135 @@
+{
+  "bread_ingredients": [
+    "Yeast",
+    "Flour",
+    "Water",
+    "Cinnamon",
+    "Salt"
+  ],
+  "bread_types": [
+    "asdf",
+    "Flatbread",
+    "Buckwheat bread",
+    "Yeast bread",
+    "Sweet bun",
+    "Varies widely",
+    "Cornbread",
+    "Various thick, round breads",
+    "Sweet bread",
+    "Fruit bread",
+    "Unleavened bread",
+    "Quick or yeast bread",
+    "Waffle",
+    "Unleavened Flatbread",
+    "Yeast bread or unleavened",
+    "Rye bread",
+    "Bun",
+    "Pancake"
+  ],
+  "collections": [
+    {
+      "depth": 1,
+      "name": "Root"
+    },
+    {
+      "depth": 2,
+      "name": "Bakeries"
+    },
+    {
+      "depth": 2,
+      "name": "BreadPage Images"
+    },
+    {
+      "depth": 2,
+      "name": "Other"
+    }
+  ],
+  "countries": [
+    "Egypt",
+    "Slovenia",
+    "United States (New England)",
+    "Japan",
+    "India (Kerala)\nSri Lanka",
+    "South America (Northern)",
+    "China (Northwestern Yunnan, Naxi people)",
+    "Polish/Ashkenazi Jewish",
+    "France",
+    "Tibet (Central)",
+    "Jamaica",
+    "Scandinavia",
+    "United Kingdom (Scotland)",
+    "United Kingdom (Wales)",
+    "Iran\nAfghanistan (northwestern)",
+    "Ireland",
+    "Italy",
+    "Libya",
+    "Turkey",
+    "North America",
+    "India\nPakistan",
+    "Poland",
+    "China",
+    "Afghanistan",
+    "Portugal (Madeira)"
+  ],
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "footer_texts": [
+    "<p>Copyright <b>The Wagtail Bakery</b>, 2019. All rights reserved.<br/><i>\"If you read a lot you're well read / If you eat a lot you're well bread.\"</i></p>"
+  ],
+  "form_submissions": [
+    {
+      "form_data": {
+        "body": "Love what you guys are doing with the site so far.",
+        "purpose": "Feedback",
+        "subject": "What's up?",
+        "your_email": "shacker@birdhouse.org",
+        "your_name": "Scot Hacker"
+      },
+      "page": "/home/contact-us/"
+    }
+  ],
+  "locales": [
+    "en"
+  ],
+  "people": [
+    "Roberta|Johnson|Editorial Manager|image:Roberta Johnson",
+    "Olivia|Ava|Director|image:Olivia Ava",
+    "Lightnin'|Hopkins|Designer|image:Lightnin' Hopkins",
+    "Muddy|Waters|Assistant Editor|image:Muddy Waters"
+  ],
+  "redirects": 0,
+  "sites": [
+    {
+      "hostname": "127.0.0.1",
+      "is_default_site": true,
+      "port": 8000,
+      "root_page": "/home/",
+      "site_name": "Wagtail Bakery"
+    }
+  ],
+  "tags": [
+    "baking",
+    "bike",
+    "dessert",
+    "economics",
+    "europe",
+    "fermentation",
+    "fire",
+    "grain",
+    "pie",
+    "pineapple",
+    "sandwich",
+    "soda",
+    "yeast"
+  ],
+  "users": [
+    {
+      "is_active": true,
+      "is_superuser": true,
+      "username": "admin"
+    }
+  ]
+}

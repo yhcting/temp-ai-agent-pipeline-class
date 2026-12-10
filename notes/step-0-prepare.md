@@ -52,6 +52,10 @@ pytest 9.2.0, pytest-django 4.14.0, pytest-playwright 0.10.0 (playwright 1.65.3)
 8. `.venv`는 pip이 없는 uv 환경이다. 설치는 `uv pip install --python .venv/Scripts/python.exe ...`.
 9. 작업 트리에서 아직 커밋되지 않은 것: `AGENTS.md`, `notes/`, `golden/`, `requirements/test.txt`, `CLAUDE.md`. 1단계 완료 시 기준점 커밋에 함께 넣는다(사용자 승인 후).
 
-## 5. 열린 질문 (사용자 결정 필요)
-- `golden/`(약 1.2MB DB + JSON)를 git에 포함할지. 기본 제안은 포함(재현성). 현재는 미커밋.
-- 목표 판 "Wagtail 8.1 · Django 6" 실제 존재·호환 확인은 2단계 시작 시.
+## 5. 결정 기록
+| 날짜 | 결정 | 결정자 | 내용·이유 |
+|:---|:---|:---|:---|
+| 2026-12-10 | `golden/`를 git에 포함한다 | 사용자 | 재현성. 커밋 `d0c9b42`에 DB(1.2MB)·`counts.json`·`pip-audit-baseline.json` 포함. `.gitattributes`에 `*.sqlite3 binary` 추가, 커밋된 DB의 해시가 원본과 같음을 확인 |
+
+## 6. 열린 질문
+- 목표 판 "Wagtail 8.1 · Django 6"의 실제 존재·호환 확인은 2단계 시작 시.

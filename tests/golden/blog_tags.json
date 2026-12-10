@@ -1,0 +1,464 @@
+{
+  "click_results": {
+    "/blog/tags/baking": {
+      "posts": [
+        "The Greatest Thing Since Sliced Bread"
+      ],
+      "redirect_chain": [
+        [
+          "/blog/tags/baking/",
+          301
+        ]
+      ],
+      "status": 200,
+      "viewing": "Viewing all blog posts by baking"
+    },
+    "/blog/tags/dessert": {
+      "posts": [
+        "Desserts with Benefits"
+      ],
+      "redirect_chain": [
+        [
+          "/blog/tags/dessert/",
+          301
+        ]
+      ],
+      "status": 200,
+      "viewing": "Viewing all blog posts by dessert"
+    },
+    "/blog/tags/fermentation": {
+      "posts": [
+        "Tracking Wild Yeast",
+        "The Great Icelandic Baking Show"
+      ],
+      "redirect_chain": [
+        [
+          "/blog/tags/fermentation/",
+          301
+        ]
+      ],
+      "status": 200,
+      "viewing": "Viewing all blog posts by fermentation"
+    },
+    "/blog/tags/fire": {
+      "posts": [
+        "Bread and Circuses"
+      ],
+      "redirect_chain": [
+        [
+          "/blog/tags/fire/",
+          301
+        ]
+      ],
+      "status": 200,
+      "viewing": "Viewing all blog posts by fire"
+    },
+    "/blog/tags/grain": {
+      "posts": [
+        "The Great Icelandic Baking Show",
+        "The Joy of (Baking) Soda"
+      ],
+      "redirect_chain": [
+        [
+          "/blog/tags/grain/",
+          301
+        ]
+      ],
+      "status": 200,
+      "viewing": "Viewing all blog posts by grain"
+    },
+    "/blog/tags/sandwich": {
+      "posts": [
+        "The Greatest Thing Since Sliced Bread"
+      ],
+      "redirect_chain": [
+        [
+          "/blog/tags/sandwich/",
+          301
+        ]
+      ],
+      "status": 200,
+      "viewing": "Viewing all blog posts by sandwich"
+    },
+    "/blog/tags/soda": {
+      "posts": [
+        "The Joy of (Baking) Soda"
+      ],
+      "redirect_chain": [
+        [
+          "/blog/tags/soda/",
+          301
+        ]
+      ],
+      "status": 200,
+      "viewing": "Viewing all blog posts by soda"
+    },
+    "/blog/tags/yeast": {
+      "posts": [
+        "Tracking Wild Yeast",
+        "Bread and Circuses",
+        "The Joy of (Baking) Soda"
+      ],
+      "redirect_chain": [
+        [
+          "/blog/tags/yeast/",
+          301
+        ]
+      ],
+      "status": 200,
+      "viewing": "Viewing all blog posts by yeast"
+    }
+  },
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "odd_paths": {
+    "no_trailing_slash": {
+      "final_messages": [],
+      "final_posts": [
+        "Tracking Wild Yeast",
+        "Bread and Circuses",
+        "The Joy of (Baking) Soda"
+      ],
+      "final_status": 200,
+      "location": "/blog/tags/yeast/",
+      "redirect_chain": [
+        [
+          "/blog/tags/yeast/",
+          301
+        ]
+      ],
+      "status": 301,
+      "url": "/blog/tags/yeast"
+    },
+    "space_in_slug": {
+      "final_messages": [],
+      "final_posts": [],
+      "final_status": 404,
+      "location": null,
+      "redirect_chain": [],
+      "status": 404,
+      "url": "/blog/tags/a%20b/"
+    },
+    "tags_root": {
+      "final_messages": [],
+      "final_posts": [
+        "The Great Icelandic Baking Show",
+        "Desserts with Benefits",
+        "Bread and Circuses",
+        "The Joy of (Baking) Soda",
+        "The Greatest Thing Since Sliced Bread",
+        "Tracking Wild Yeast"
+      ],
+      "final_status": 200,
+      "location": "/blog/",
+      "redirect_chain": [
+        [
+          "/blog/",
+          302
+        ]
+      ],
+      "status": 302,
+      "url": "/blog/tags/"
+    },
+    "unknown_tag": {
+      "final_messages": [
+        "There are no blog posts tagged with \"zzz-no-such-tag\""
+      ],
+      "final_posts": [
+        "The Great Icelandic Baking Show",
+        "Desserts with Benefits",
+        "Bread and Circuses",
+        "The Joy of (Baking) Soda",
+        "The Greatest Thing Since Sliced Bread",
+        "Tracking Wild Yeast"
+      ],
+      "final_status": 200,
+      "location": "/blog/",
+      "redirect_chain": [
+        [
+          "/blog/",
+          302
+        ]
+      ],
+      "status": 302,
+      "url": "/blog/tags/zzz-no-such-tag/"
+    },
+    "uppercase_tag": {
+      "final_messages": [
+        "There are no blog posts tagged with \"Yeast\""
+      ],
+      "final_posts": [
+        "The Great Icelandic Baking Show",
+        "Desserts with Benefits",
+        "Bread and Circuses",
+        "The Joy of (Baking) Soda",
+        "The Greatest Thing Since Sliced Bread",
+        "Tracking Wild Yeast"
+      ],
+      "final_status": 200,
+      "location": "/blog/",
+      "redirect_chain": [
+        [
+          "/blog/",
+          302
+        ]
+      ],
+      "status": 302,
+      "url": "/blog/tags/Yeast/"
+    }
+  },
+  "tags": {
+    "baking": {
+      "empty_notice": false,
+      "h1": [
+        ""
+      ],
+      "name": "baking",
+      "posts": [
+        {
+          "byline": "Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+          "href": "/blog/sliced-bread/",
+          "summary": "Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to …",
+          "title": "The Greatest Thing Since Sliced Bread"
+        }
+      ],
+      "status": 200,
+      "tag_links": [],
+      "title": "Wagtail demo bakery",
+      "used_by_blog_posts": true,
+      "viewing": "Viewing all blog posts by baking"
+    },
+    "bike": {
+      "empty_notice": true,
+      "h1": [
+        ""
+      ],
+      "name": "bike",
+      "posts": [],
+      "status": 200,
+      "tag_links": [],
+      "title": "Wagtail demo bakery",
+      "used_by_blog_posts": false,
+      "viewing": "Viewing all blog posts by bike"
+    },
+    "dessert": {
+      "empty_notice": false,
+      "h1": [
+        ""
+      ],
+      "name": "dessert",
+      "posts": [
+        {
+          "byline": "Feb. 24, 2019 by Olivia Ava",
+          "href": "/blog/desserts-benefits/",
+          "summary": "A Boston cream pie is a yellow butter cake that is filled with custard or …",
+          "title": "Desserts with Benefits"
+        }
+      ],
+      "status": 200,
+      "tag_links": [],
+      "title": "Wagtail demo bakery",
+      "used_by_blog_posts": true,
+      "viewing": "Viewing all blog posts by dessert"
+    },
+    "economics": {
+      "empty_notice": true,
+      "h1": [
+        ""
+      ],
+      "name": "economics",
+      "posts": [],
+      "status": 200,
+      "tag_links": [],
+      "title": "Wagtail demo bakery",
+      "used_by_blog_posts": false,
+      "viewing": "Viewing all blog posts by economics"
+    },
+    "europe": {
+      "empty_notice": true,
+      "h1": [
+        ""
+      ],
+      "name": "europe",
+      "posts": [],
+      "status": 200,
+      "tag_links": [],
+      "title": "Wagtail demo bakery",
+      "used_by_blog_posts": false,
+      "viewing": "Viewing all blog posts by europe"
+    },
+    "fermentation": {
+      "empty_notice": false,
+      "h1": [
+        ""
+      ],
+      "name": "fermentation",
+      "posts": [
+        {
+          "byline": "Jan. 12, 2019 by Roberta Johnson",
+          "href": "/blog/wild-yeast/",
+          "summary": "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal …",
+          "title": "Tracking Wild Yeast"
+        },
+        {
+          "byline": "March 21, 2019 by Lightnin' Hopkins",
+          "href": "/blog/icelandic-baking/",
+          "summary": "Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through …",
+          "title": "The Great Icelandic Baking Show"
+        }
+      ],
+      "status": 200,
+      "tag_links": [],
+      "title": "Wagtail demo bakery",
+      "used_by_blog_posts": true,
+      "viewing": "Viewing all blog posts by fermentation"
+    },
+    "fire": {
+      "empty_notice": false,
+      "h1": [
+        ""
+      ],
+      "name": "fire",
+      "posts": [
+        {
+          "byline": "Feb. 14, 2019 by Olivia Ava",
+          "href": "/blog/bread-circuses/",
+          "summary": "Baking is a method of cooking food that uses prolonged dry heat, normally in an …",
+          "title": "Bread and Circuses"
+        }
+      ],
+      "status": 200,
+      "tag_links": [],
+      "title": "Wagtail demo bakery",
+      "used_by_blog_posts": true,
+      "viewing": "Viewing all blog posts by fire"
+    },
+    "grain": {
+      "empty_notice": false,
+      "h1": [
+        ""
+      ],
+      "name": "grain",
+      "posts": [
+        {
+          "byline": "March 21, 2019 by Lightnin' Hopkins",
+          "href": "/blog/icelandic-baking/",
+          "summary": "Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through …",
+          "title": "The Great Icelandic Baking Show"
+        },
+        {
+          "byline": "Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+          "href": "/blog/joy-baking-soda/",
+          "summary": "During the early years of European settlement of the Americas, settlers and some groups of …",
+          "title": "The Joy of (Baking) Soda"
+        }
+      ],
+      "status": 200,
+      "tag_links": [],
+      "title": "Wagtail demo bakery",
+      "used_by_blog_posts": true,
+      "viewing": "Viewing all blog posts by grain"
+    },
+    "pie": {
+      "empty_notice": true,
+      "h1": [
+        ""
+      ],
+      "name": "pie",
+      "posts": [],
+      "status": 200,
+      "tag_links": [],
+      "title": "Wagtail demo bakery",
+      "used_by_blog_posts": false,
+      "viewing": "Viewing all blog posts by pie"
+    },
+    "pineapple": {
+      "empty_notice": true,
+      "h1": [
+        ""
+      ],
+      "name": "pineapple",
+      "posts": [],
+      "status": 200,
+      "tag_links": [],
+      "title": "Wagtail demo bakery",
+      "used_by_blog_posts": false,
+      "viewing": "Viewing all blog posts by pineapple"
+    },
+    "sandwich": {
+      "empty_notice": false,
+      "h1": [
+        ""
+      ],
+      "name": "sandwich",
+      "posts": [
+        {
+          "byline": "Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+          "href": "/blog/sliced-bread/",
+          "summary": "Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to …",
+          "title": "The Greatest Thing Since Sliced Bread"
+        }
+      ],
+      "status": 200,
+      "tag_links": [],
+      "title": "Wagtail demo bakery",
+      "used_by_blog_posts": true,
+      "viewing": "Viewing all blog posts by sandwich"
+    },
+    "soda": {
+      "empty_notice": false,
+      "h1": [
+        ""
+      ],
+      "name": "soda",
+      "posts": [
+        {
+          "byline": "Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+          "href": "/blog/joy-baking-soda/",
+          "summary": "During the early years of European settlement of the Americas, settlers and some groups of …",
+          "title": "The Joy of (Baking) Soda"
+        }
+      ],
+      "status": 200,
+      "tag_links": [],
+      "title": "Wagtail demo bakery",
+      "used_by_blog_posts": true,
+      "viewing": "Viewing all blog posts by soda"
+    },
+    "yeast": {
+      "empty_notice": false,
+      "h1": [
+        ""
+      ],
+      "name": "yeast",
+      "posts": [
+        {
+          "byline": "Jan. 12, 2019 by Roberta Johnson",
+          "href": "/blog/wild-yeast/",
+          "summary": "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal …",
+          "title": "Tracking Wild Yeast"
+        },
+        {
+          "byline": "Feb. 14, 2019 by Olivia Ava",
+          "href": "/blog/bread-circuses/",
+          "summary": "Baking is a method of cooking food that uses prolonged dry heat, normally in an …",
+          "title": "Bread and Circuses"
+        },
+        {
+          "byline": "Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+          "href": "/blog/joy-baking-soda/",
+          "summary": "During the early years of European settlement of the Americas, settlers and some groups of …",
+          "title": "The Joy of (Baking) Soda"
+        }
+      ],
+      "status": 200,
+      "tag_links": [],
+      "title": "Wagtail demo bakery",
+      "used_by_blog_posts": true,
+      "viewing": "Viewing all blog posts by yeast"
+    }
+  }
+}

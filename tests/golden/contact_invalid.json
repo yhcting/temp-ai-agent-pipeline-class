@@ -1,0 +1,244 @@
+{
+  "cases": [
+    {
+      "alerts": [
+        "This field is required."
+      ],
+      "has_form": true,
+      "location": null,
+      "mails_sent": 0,
+      "main_text_has_thanks": false,
+      "name": "missing_subject",
+      "payload": {
+        "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+        "purpose": "Question",
+        "your_email": "haneul@example.com",
+        "your_name": "김하늘"
+      },
+      "status": 200,
+      "submissions_added": 0,
+      "values_after": {
+        "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+        "purpose": "Question",
+        "subject": "",
+        "your_email": "haneul@example.com",
+        "your_name": "김하늘"
+      }
+    },
+    {
+      "alerts": [],
+      "has_form": true,
+      "location": null,
+      "mails_sent": 0,
+      "main_text_has_thanks": false,
+      "name": "missing_your_name",
+      "payload": {
+        "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+        "purpose": "Question",
+        "subject": "빵 주문 문의 (Order)",
+        "your_email": "haneul@example.com"
+      },
+      "status": 200,
+      "submissions_added": 0,
+      "values_after": {
+        "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+        "purpose": "Question",
+        "subject": "빵 주문 문의 (Order)",
+        "your_email": "haneul@example.com",
+        "your_name": ""
+      }
+    },
+    {
+      "alerts": [],
+      "has_form": true,
+      "location": null,
+      "mails_sent": 0,
+      "main_text_has_thanks": false,
+      "name": "missing_your_email",
+      "payload": {
+        "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+        "purpose": "Question",
+        "subject": "빵 주문 문의 (Order)",
+        "your_name": "김하늘"
+      },
+      "status": 200,
+      "submissions_added": 0,
+      "values_after": {
+        "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+        "purpose": "Question",
+        "subject": "빵 주문 문의 (Order)",
+        "your_email": "",
+        "your_name": "김하늘"
+      }
+    },
+    {
+      "alerts": [],
+      "has_form": true,
+      "location": null,
+      "mails_sent": 0,
+      "main_text_has_thanks": false,
+      "name": "missing_purpose",
+      "payload": {
+        "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+        "subject": "빵 주문 문의 (Order)",
+        "your_email": "haneul@example.com",
+        "your_name": "김하늘"
+      },
+      "status": 200,
+      "submissions_added": 0,
+      "values_after": {
+        "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+        "purpose": "Comment",
+        "subject": "빵 주문 문의 (Order)",
+        "your_email": "haneul@example.com",
+        "your_name": "김하늘"
+      }
+    },
+    {
+      "alerts": [],
+      "has_form": true,
+      "location": null,
+      "mails_sent": 0,
+      "main_text_has_thanks": false,
+      "name": "missing_body",
+      "payload": {
+        "purpose": "Question",
+        "subject": "빵 주문 문의 (Order)",
+        "your_email": "haneul@example.com",
+        "your_name": "김하늘"
+      },
+      "status": 200,
+      "submissions_added": 0,
+      "values_after": {
+        "body": "",
+        "purpose": "Question",
+        "subject": "빵 주문 문의 (Order)",
+        "your_email": "haneul@example.com",
+        "your_name": "김하늘"
+      }
+    },
+    {
+      "alerts": [
+        "This field is required."
+      ],
+      "has_form": true,
+      "location": null,
+      "mails_sent": 0,
+      "main_text_has_thanks": false,
+      "name": "empty",
+      "payload": {},
+      "status": 200,
+      "submissions_added": 0,
+      "values_after": {
+        "body": "",
+        "purpose": "Comment",
+        "subject": "",
+        "your_email": "",
+        "your_name": ""
+      }
+    },
+    {
+      "alerts": [],
+      "has_form": true,
+      "location": null,
+      "mails_sent": 0,
+      "main_text_has_thanks": false,
+      "name": "invalid_email",
+      "payload": {
+        "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+        "purpose": "Question",
+        "subject": "빵 주문 문의 (Order)",
+        "your_email": "not-an-email",
+        "your_name": "김하늘"
+      },
+      "status": 200,
+      "submissions_added": 0,
+      "values_after": {
+        "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+        "purpose": "Question",
+        "subject": "빵 주문 문의 (Order)",
+        "your_email": "not-an-email",
+        "your_name": "김하늘"
+      }
+    },
+    {
+      "alerts": [],
+      "has_form": true,
+      "location": null,
+      "mails_sent": 0,
+      "main_text_has_thanks": false,
+      "name": "invalid_purpose",
+      "payload": {
+        "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+        "purpose": "Nope",
+        "subject": "빵 주문 문의 (Order)",
+        "your_email": "haneul@example.com",
+        "your_name": "김하늘"
+      },
+      "status": 200,
+      "submissions_added": 0,
+      "values_after": {
+        "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+        "purpose": "Comment",
+        "subject": "빵 주문 문의 (Order)",
+        "your_email": "haneul@example.com",
+        "your_name": "김하늘"
+      }
+    },
+    {
+      "alerts": [
+        "Ensure this value has at most 255 characters (it has 256)."
+      ],
+      "has_form": true,
+      "location": null,
+      "mails_sent": 0,
+      "main_text_has_thanks": false,
+      "name": "subject_too_long",
+      "payload": {
+        "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+        "purpose": "Question",
+        "subject": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "your_email": "haneul@example.com",
+        "your_name": "김하늘"
+      },
+      "status": 200,
+      "submissions_added": 0,
+      "values_after": {
+        "body": "첫 줄입니다.\n둘째 줄: 바게트 3개 & 식빵 <2>개",
+        "purpose": "Question",
+        "subject": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "your_email": "haneul@example.com",
+        "your_name": "김하늘"
+      }
+    },
+    {
+      "alerts": [],
+      "has_form": true,
+      "location": null,
+      "mails_sent": 0,
+      "main_text_has_thanks": false,
+      "name": "whitespace_body",
+      "payload": {
+        "body": "   ",
+        "purpose": "Question",
+        "subject": "빵 주문 문의 (Order)",
+        "your_email": "haneul@example.com",
+        "your_name": "김하늘"
+      },
+      "status": 200,
+      "submissions_added": 0,
+      "values_after": {
+        "body": "   ",
+        "purpose": "Question",
+        "subject": "빵 주문 문의 (Order)",
+        "your_email": "haneul@example.com",
+        "your_name": "김하늘"
+      }
+    }
+  ],
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  }
+}

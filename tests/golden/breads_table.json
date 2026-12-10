@@ -1,0 +1,895 @@
+{
+  "captured_with": "python -m tests.capture.breads",
+  "count": 11,
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "index": {
+    "document_title": "Wagtail demo bakery Breads",
+    "h1": "Breads",
+    "introduction": "We feature outlandishly delicious breads sourced from every continent (except Antarctica)",
+    "items": [
+      {
+        "href": "/breads/bolani/",
+        "img": {
+          "alt": "Afghan Bolani",
+          "height": 180,
+          "width": 180
+        },
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "Afghanistan",
+        "title": "Bolani",
+        "type": "Flatbread"
+      },
+      {
+        "href": "/breads/black-bread/",
+        "img": {
+          "alt": "Rye Bread",
+          "height": 180,
+          "width": 180
+        },
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "Scandinavia",
+        "title": "Black bread",
+        "type": "Rye bread"
+      },
+      {
+        "href": "/breads/bhakri/",
+        "img": {
+          "alt": "Bhakri",
+          "height": 180,
+          "width": 180
+        },
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "India Pakistan",
+        "title": "Bhakri",
+        "type": "Unleavened Flatbread"
+      },
+      {
+        "href": "/breads/bazin/",
+        "img": {
+          "alt": "Bazin",
+          "height": 180,
+          "width": 180
+        },
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "Libya",
+        "title": "Bazin",
+        "type": "Unleavened bread"
+      },
+      {
+        "href": "/breads/bammy/",
+        "img": {
+          "alt": "Bammies",
+          "height": 180,
+          "width": 180
+        },
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "Jamaica",
+        "title": "Bammy",
+        "type": "Flatbread"
+      },
+      {
+        "href": "/breads/baguette-french-stick-french-bread/",
+        "img": {
+          "alt": "Baguette",
+          "height": 180,
+          "width": 180
+        },
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "France",
+        "title": "Baguette",
+        "type": "Yeast bread"
+      },
+      {
+        "href": "/breads/bagel/",
+        "img": {
+          "alt": "Bagel",
+          "height": 180,
+          "width": 180
+        },
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "Polish/Ashkenazi Jewish",
+        "title": "Bagel",
+        "type": "Yeast bread"
+      },
+      {
+        "href": "/breads/arepa/",
+        "img": {
+          "alt": "Arepa",
+          "height": 180,
+          "width": 180
+        },
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "South America (Northern)",
+        "title": "Arepa",
+        "type": "Cornbread"
+      },
+      {
+        "href": "/breads/appam-hoppers/",
+        "img": {
+          "alt": "Appam",
+          "height": 180,
+          "width": 180
+        },
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "India (Kerala) Sri Lanka",
+        "title": "Appam",
+        "type": "Varies widely"
+      },
+      {
+        "href": "/breads/anpan/",
+        "img": {
+          "alt": "Bunanpankatori",
+          "height": 180,
+          "width": 180
+        },
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "Japan",
+        "title": "Anpan",
+        "type": "Sweet bun"
+      },
+      {
+        "href": "/breads/anadama-bread/",
+        "img": {
+          "alt": "Anadama_bread",
+          "height": 180,
+          "width": 180
+        },
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "United States (New England)",
+        "title": "Anadama",
+        "type": "Yeast bread"
+      }
+    ]
+  },
+  "queries": {
+    "": {
+      "pagination": "previous 1 (current) next",
+      "status": 200,
+      "titles": [
+        "Bolani",
+        "Black bread",
+        "Bhakri",
+        "Bazin",
+        "Bammy",
+        "Baguette",
+        "Bagel",
+        "Arepa",
+        "Appam",
+        "Anpan",
+        "Anadama"
+      ]
+    },
+    "?bread_type=1": {
+      "pagination": "previous 1 (current) next",
+      "status": 200,
+      "titles": [
+        "Bolani",
+        "Black bread",
+        "Bhakri",
+        "Bazin",
+        "Bammy",
+        "Baguette",
+        "Bagel",
+        "Arepa",
+        "Appam",
+        "Anpan",
+        "Anadama"
+      ]
+    },
+    "?country=1": {
+      "pagination": "previous 1 (current) next",
+      "status": 200,
+      "titles": [
+        "Bolani",
+        "Black bread",
+        "Bhakri",
+        "Bazin",
+        "Bammy",
+        "Baguette",
+        "Bagel",
+        "Arepa",
+        "Appam",
+        "Anpan",
+        "Anadama"
+      ]
+    },
+    "?origin=Japan": {
+      "pagination": "previous 1 (current) next",
+      "status": 200,
+      "titles": [
+        "Bolani",
+        "Black bread",
+        "Bhakri",
+        "Bazin",
+        "Bammy",
+        "Baguette",
+        "Bagel",
+        "Arepa",
+        "Appam",
+        "Anpan",
+        "Anadama"
+      ]
+    },
+    "?page=-1": {
+      "pagination": "previous 1 (current) next",
+      "status": 200,
+      "titles": [
+        "Bolani",
+        "Black bread",
+        "Bhakri",
+        "Bazin",
+        "Bammy",
+        "Baguette",
+        "Bagel",
+        "Arepa",
+        "Appam",
+        "Anpan",
+        "Anadama"
+      ]
+    },
+    "?page=0": {
+      "pagination": "previous 1 (current) next",
+      "status": 200,
+      "titles": [
+        "Bolani",
+        "Black bread",
+        "Bhakri",
+        "Bazin",
+        "Bammy",
+        "Baguette",
+        "Bagel",
+        "Arepa",
+        "Appam",
+        "Anpan",
+        "Anadama"
+      ]
+    },
+    "?page=1": {
+      "pagination": "previous 1 (current) next",
+      "status": 200,
+      "titles": [
+        "Bolani",
+        "Black bread",
+        "Bhakri",
+        "Bazin",
+        "Bammy",
+        "Baguette",
+        "Bagel",
+        "Arepa",
+        "Appam",
+        "Anpan",
+        "Anadama"
+      ]
+    },
+    "?page=1&page=2": {
+      "pagination": "previous 1 (current) next",
+      "status": 200,
+      "titles": [
+        "Bolani",
+        "Black bread",
+        "Bhakri",
+        "Bazin",
+        "Bammy",
+        "Baguette",
+        "Bagel",
+        "Arepa",
+        "Appam",
+        "Anpan",
+        "Anadama"
+      ]
+    },
+    "?page=2": {
+      "pagination": "previous 1 (current) next",
+      "status": 200,
+      "titles": [
+        "Bolani",
+        "Black bread",
+        "Bhakri",
+        "Bazin",
+        "Bammy",
+        "Baguette",
+        "Bagel",
+        "Arepa",
+        "Appam",
+        "Anpan",
+        "Anadama"
+      ]
+    },
+    "?page=abc": {
+      "pagination": "previous 1 (current) next",
+      "status": 200,
+      "titles": [
+        "Bolani",
+        "Black bread",
+        "Bhakri",
+        "Bazin",
+        "Bammy",
+        "Baguette",
+        "Bagel",
+        "Arepa",
+        "Appam",
+        "Anpan",
+        "Anadama"
+      ]
+    },
+    "?type=Flatbread": {
+      "pagination": "previous 1 (current) next",
+      "status": 200,
+      "titles": [
+        "Bolani",
+        "Black bread",
+        "Bhakri",
+        "Bazin",
+        "Bammy",
+        "Baguette",
+        "Bagel",
+        "Arepa",
+        "Appam",
+        "Anpan",
+        "Anadama"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "db_origin": "Afghanistan",
+      "db_type": "Flatbread",
+      "detail": {
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Breads",
+            "/breads/"
+          ],
+          [
+            "Bolani",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Bolani",
+        "h1": "Bolani",
+        "imgs": [
+          {
+            "alt": "Afghan Bolani",
+            "height": 375,
+            "width": 500
+          },
+          {
+            "alt": "Afghan Bolani",
+            "height": 375,
+            "width": 500
+          }
+        ],
+        "ingredients": [],
+        "introduction": "Perakai is made for special occasions like birthday parties, engagement parties or holidays.",
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "Afghanistan",
+        "type": "Flatbread"
+      },
+      "href": "/breads/bolani/",
+      "origin": "Afghanistan",
+      "slug": "bolani",
+      "title": "Bolani",
+      "type": "Flatbread"
+    },
+    {
+      "db_origin": "Scandinavia",
+      "db_type": "Rye bread",
+      "detail": {
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Breads",
+            "/breads/"
+          ],
+          [
+            "Black bread",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Black bread",
+        "h1": "Black bread",
+        "imgs": [
+          {
+            "alt": "Rye Bread",
+            "height": 322,
+            "width": 500
+          },
+          {
+            "alt": "Rye Bread",
+            "height": 322,
+            "width": 500
+          }
+        ],
+        "ingredients": [],
+        "introduction": "Rye bread is a type of bread made with various proportions of flour from rye grain",
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "Scandinavia",
+        "type": "Rye bread"
+      },
+      "href": "/breads/black-bread/",
+      "origin": "Scandinavia",
+      "slug": "black-bread",
+      "title": "Black bread",
+      "type": "Rye bread"
+    },
+    {
+      "db_origin": "India\nPakistan",
+      "db_type": "Unleavened Flatbread",
+      "detail": {
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Breads",
+            "/breads/"
+          ],
+          [
+            "Bhakri",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Bhakri",
+        "h1": "Bhakri",
+        "imgs": [
+          {
+            "alt": "Bhakri",
+            "height": 375,
+            "width": 500
+          },
+          {
+            "alt": "Bhakri",
+            "height": 375,
+            "width": 500
+          }
+        ],
+        "ingredients": [],
+        "introduction": "Bhakri is a round flat unleavened bread often used in the cuisine of the state of mainly Maharashtra, but also in Gujarat.",
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "India Pakistan",
+        "type": "Unleavened Flatbread"
+      },
+      "href": "/breads/bhakri/",
+      "origin": "India Pakistan",
+      "slug": "bhakri",
+      "title": "Bhakri",
+      "type": "Unleavened Flatbread"
+    },
+    {
+      "db_origin": "Libya",
+      "db_type": "Unleavened bread",
+      "detail": {
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Breads",
+            "/breads/"
+          ],
+          [
+            "Bazin",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Bazin",
+        "h1": "Bazin",
+        "imgs": [
+          {
+            "alt": "Bazin",
+            "height": 375,
+            "width": 500
+          },
+          {
+            "alt": "Bazin",
+            "height": 375,
+            "width": 500
+          }
+        ],
+        "ingredients": [],
+        "introduction": "When consumed, bazin may be \"crumpled and eaten with the fingers.\"",
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "Libya",
+        "type": "Unleavened bread"
+      },
+      "href": "/breads/bazin/",
+      "origin": "Libya",
+      "slug": "bazin",
+      "title": "Bazin",
+      "type": "Unleavened bread"
+    },
+    {
+      "db_origin": "Jamaica",
+      "db_type": "Flatbread",
+      "detail": {
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Breads",
+            "/breads/"
+          ],
+          [
+            "Bammy",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Bammy",
+        "h1": "Bammy",
+        "imgs": [
+          {
+            "alt": "Bammies",
+            "height": 449,
+            "width": 500
+          },
+          {
+            "alt": "Bammies",
+            "height": 449,
+            "width": 500
+          }
+        ],
+        "ingredients": [],
+        "introduction": "Bammies, like wheat bread and tortillas, are served at any meal or consumed as a snack.",
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "Jamaica",
+        "type": "Flatbread"
+      },
+      "href": "/breads/bammy/",
+      "origin": "Jamaica",
+      "slug": "bammy",
+      "title": "Bammy",
+      "type": "Flatbread"
+    },
+    {
+      "db_origin": "France",
+      "db_type": "Yeast bread",
+      "detail": {
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Breads",
+            "/breads/"
+          ],
+          [
+            "Baguette",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Baguette",
+        "h1": "Baguette",
+        "imgs": [
+          {
+            "alt": "Baguette",
+            "height": 242,
+            "width": 500
+          },
+          {
+            "alt": "Baguette",
+            "height": 242,
+            "width": 500
+          }
+        ],
+        "ingredients": [],
+        "introduction": "A baguette has a diameter of about 5 or 6 centimetres and a usual length of about 65 centimetres (26 in), although a baguette can be up to a metre (39 in) long.",
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "France",
+        "type": "Yeast bread"
+      },
+      "href": "/breads/baguette-french-stick-french-bread/",
+      "origin": "France",
+      "slug": "baguette-french-stick-french-bread",
+      "title": "Baguette",
+      "type": "Yeast bread"
+    },
+    {
+      "db_origin": "Polish/Ashkenazi Jewish",
+      "db_type": "Yeast bread",
+      "detail": {
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Breads",
+            "/breads/"
+          ],
+          [
+            "Bagel",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Bagel",
+        "h1": "Bagel",
+        "imgs": [
+          {
+            "alt": "Bagel",
+            "height": 432,
+            "width": 500
+          },
+          {
+            "alt": "Bagel",
+            "height": 432,
+            "width": 500
+          }
+        ],
+        "ingredients": [],
+        "introduction": "Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century.",
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "Polish/Ashkenazi Jewish",
+        "type": "Yeast bread"
+      },
+      "href": "/breads/bagel/",
+      "origin": "Polish/Ashkenazi Jewish",
+      "slug": "bagel",
+      "title": "Bagel",
+      "type": "Yeast bread"
+    },
+    {
+      "db_origin": "South America (Northern)",
+      "db_type": "Cornbread",
+      "detail": {
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Breads",
+            "/breads/"
+          ],
+          [
+            "Arepa",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Arepa",
+        "h1": "Arepa",
+        "imgs": [
+          {
+            "alt": "Arepa",
+            "height": 375,
+            "width": 500
+          },
+          {
+            "alt": "Arepa",
+            "height": 375,
+            "width": 500
+          }
+        ],
+        "ingredients": [],
+        "introduction": "Arepa is a type of food made of ground maize dough or cooked flour prominent in the cuisine of Colombia and Venezuela.",
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "South America (Northern)",
+        "type": "Cornbread"
+      },
+      "href": "/breads/arepa/",
+      "origin": "South America (Northern)",
+      "slug": "arepa",
+      "title": "Arepa",
+      "type": "Cornbread"
+    },
+    {
+      "db_origin": "India (Kerala)\nSri Lanka",
+      "db_type": "Varies widely",
+      "detail": {
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Breads",
+            "/breads/"
+          ],
+          [
+            "Appam",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Appam",
+        "h1": "Appam",
+        "imgs": [
+          {
+            "alt": "Appam",
+            "height": 225,
+            "width": 500
+          },
+          {
+            "alt": "Appam",
+            "height": 225,
+            "width": 500
+          }
+        ],
+        "ingredients": [],
+        "introduction": "Appam is a type of pancake made with fermented rice batter and coconut milk. It is a common food in Kerala, Tamil Nadu and Sri Lanka. It is eaten most frequently for breakfast or dinner.",
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "India (Kerala) Sri Lanka",
+        "type": "Varies widely"
+      },
+      "href": "/breads/appam-hoppers/",
+      "origin": "India (Kerala) Sri Lanka",
+      "slug": "appam-hoppers",
+      "title": "Appam",
+      "type": "Varies widely"
+    },
+    {
+      "db_origin": "Japan",
+      "db_type": "Sweet bun",
+      "detail": {
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Breads",
+            "/breads/"
+          ],
+          [
+            "Anpan",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Anpan",
+        "h1": "Anpan",
+        "imgs": [
+          {
+            "alt": "Bunanpankatori",
+            "height": 400,
+            "width": 500
+          },
+          {
+            "alt": "Bunanpankatori",
+            "height": 400,
+            "width": 500
+          }
+        ],
+        "ingredients": [],
+        "introduction": "Anpan was first made in 1875, during the Meiji period, by a man called Yasubei Kimura, a samurai who lost his job with the rise of the conscript Imperial Army and the dissolution of the samurai as a social class.",
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "Japan",
+        "type": "Sweet bun"
+      },
+      "href": "/breads/anpan/",
+      "origin": "Japan",
+      "slug": "anpan",
+      "title": "Anpan",
+      "type": "Sweet bun"
+    },
+    {
+      "db_origin": "United States (New England)",
+      "db_type": "Yeast bread",
+      "detail": {
+        "breadcrumb": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Breads",
+            "/breads/"
+          ],
+          [
+            "Anadama",
+            null
+          ]
+        ],
+        "document_title": "Wagtail demo bakery Anadama",
+        "h1": "Anadama",
+        "imgs": [
+          {
+            "alt": "Anadama_bread",
+            "height": 333,
+            "width": 500
+          },
+          {
+            "alt": "Anadama_bread",
+            "height": 333,
+            "width": 500
+          }
+        ],
+        "ingredients": [],
+        "introduction": "It is not readily agreed exactly when or where the bread originated, except it existed before 1850 in Rockport, Massachusetts. It is thought to have come from the local fishing community, but it may have come through the Finnish community of local stonecutters.",
+        "labels": [
+          "Origin",
+          "Type"
+        ],
+        "origin": "United States (New England)",
+        "type": "Yeast bread"
+      },
+      "href": "/breads/anadama-bread/",
+      "origin": "United States (New England)",
+      "slug": "anadama-bread",
+      "title": "Anadama",
+      "type": "Yeast bread"
+    }
+  ],
+  "statuses": {
+    "/breads/": 200,
+    "/breads/bolani/": 200,
+    "/breads/nonexistent-bread/": 404,
+    "/home/breads/": 404
+  }
+}

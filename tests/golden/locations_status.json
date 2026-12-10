@@ -1,0 +1,1999 @@
+{
+  "captured_with": "python -m tests.capture.locations",
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "grid": {
+    "akranes": [
+      {
+        "instant": "2024-01-01T00:00:00",
+        "label": "Mon 자정",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T08:59:59",
+        "label": "Mon 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T09:00:00",
+        "label": "Mon 여는 시각",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T12:00:00",
+        "label": "Mon 정오",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T18:00:00",
+        "label": "Mon 닫는 시각",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T18:00:01",
+        "label": "Mon 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T23:59:59",
+        "label": "Mon 하루 끝",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-02T00:00:00",
+        "label": "Tue 자정",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T08:59:59",
+        "label": "Tue 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T09:00:00",
+        "label": "Tue 여는 시각",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T12:00:00",
+        "label": "Tue 정오",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T20:00:00",
+        "label": "Tue 닫는 시각",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T20:00:01",
+        "label": "Tue 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T23:59:59",
+        "label": "Tue 하루 끝",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-03T00:00:00",
+        "label": "Wed 자정",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T05:59:59",
+        "label": "Wed 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T05:59:59",
+        "label": "평일(수) 이른 아침 6시 정각 직전",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T06:00:00",
+        "label": "평일(수) 6시 정각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T06:00:00",
+        "label": "Wed 여는 시각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T12:00:00",
+        "label": "Wed 정오",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T18:00:00",
+        "label": "Wed 닫는 시각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T18:00:01",
+        "label": "Wed 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T23:59:59",
+        "label": "Wed 하루 끝",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-04T00:00:00",
+        "label": "Thu 자정",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T08:59:59",
+        "label": "Thu 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T09:00:00",
+        "label": "Thu 여는 시각",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T12:00:00",
+        "label": "Thu 정오",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T22:00:00",
+        "label": "Thu 닫는 시각",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T22:00:01",
+        "label": "Thu 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T23:59:59",
+        "label": "Thu 하루 끝",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-05T00:00:00",
+        "label": "Fri 자정",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T08:59:59",
+        "label": "Fri 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T09:00:00",
+        "label": "Fri 여는 시각",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T12:00:00",
+        "label": "Fri 정오",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T18:00:00",
+        "label": "Fri 닫는 시각",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T18:00:01",
+        "label": "Fri 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T23:59:59",
+        "label": "Fri 하루 끝",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-06T00:00:00",
+        "label": "Sat 자정",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T08:59:59",
+        "label": "Sat 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T09:00:00",
+        "label": "Sat 여는 시각",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T12:00:00",
+        "label": "Sat 정오",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T13:00:00",
+        "label": "Sat 닫는 시각",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T13:00:01",
+        "label": "Sat 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T23:59:59",
+        "label": "Sat 하루 끝",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-07T00:00:00",
+        "label": "Sun 자정",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T12:00:00",
+        "label": "Sun 정오",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T23:59:59",
+        "label": "Sun 하루 끝",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-08T00:00:00",
+        "label": "자정 경계: 일 23:59:59 의 다음 초 = 월 00:00:00",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-02-26T12:00:00",
+        "label": "같은 월요일 정오, 다른 날짜",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-02-29T10:00:00",
+        "label": "윤일(목) 10시",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-03-10T12:00:00",
+        "label": "미국 서머타임 시작일(일) 정오",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-11-03T10:00:00",
+        "label": "미국 서머타임 끝나는 날(일) 10시",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-12-31T23:59:59",
+        "label": "해넘이 화 23:59:59",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2025-01-01T00:00:00",
+        "label": "해넘이 수 00:00:00",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2025-06-02T12:00:00",
+        "label": "같은 월요일 정오, 다른 해",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2026-12-10T12:00:00",
+        "label": "골든 DB 캡처 무렵(목) 정오",
+        "status": "closed",
+        "weekday": "Thursday"
+      }
+    ],
+    "hofn": [
+      {
+        "instant": "2024-01-01T00:00:00",
+        "label": "Mon 자정",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T08:59:59",
+        "label": "Mon 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T09:00:00",
+        "label": "Mon 여는 시각",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T12:00:00",
+        "label": "Mon 정오",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T18:00:00",
+        "label": "Mon 닫는 시각",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T18:00:01",
+        "label": "Mon 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T23:59:59",
+        "label": "Mon 하루 끝",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-02T00:00:00",
+        "label": "Tue 자정",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T08:59:59",
+        "label": "Tue 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T09:00:00",
+        "label": "Tue 여는 시각",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T12:00:00",
+        "label": "Tue 정오",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T20:00:00",
+        "label": "Tue 닫는 시각",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T20:00:01",
+        "label": "Tue 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T23:59:59",
+        "label": "Tue 하루 끝",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-03T00:00:00",
+        "label": "Wed 자정",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T05:59:59",
+        "label": "Wed 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T05:59:59",
+        "label": "평일(수) 이른 아침 6시 정각 직전",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T06:00:00",
+        "label": "평일(수) 6시 정각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T06:00:00",
+        "label": "Wed 여는 시각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T12:00:00",
+        "label": "Wed 정오",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T18:00:00",
+        "label": "Wed 닫는 시각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T18:00:01",
+        "label": "Wed 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T23:59:59",
+        "label": "Wed 하루 끝",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-04T00:00:00",
+        "label": "Thu 자정",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T08:59:59",
+        "label": "Thu 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T09:00:00",
+        "label": "Thu 여는 시각",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T12:00:00",
+        "label": "Thu 정오",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T22:00:00",
+        "label": "Thu 닫는 시각",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T22:00:01",
+        "label": "Thu 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T23:59:59",
+        "label": "Thu 하루 끝",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-05T00:00:00",
+        "label": "Fri 자정",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T08:59:59",
+        "label": "Fri 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T09:00:00",
+        "label": "Fri 여는 시각",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T12:00:00",
+        "label": "Fri 정오",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T18:00:00",
+        "label": "Fri 닫는 시각",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T18:00:01",
+        "label": "Fri 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T23:59:59",
+        "label": "Fri 하루 끝",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-06T00:00:00",
+        "label": "Sat 자정",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T08:59:59",
+        "label": "Sat 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T09:00:00",
+        "label": "Sat 여는 시각",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T12:00:00",
+        "label": "Sat 정오",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T13:00:00",
+        "label": "Sat 닫는 시각",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T13:00:01",
+        "label": "Sat 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T23:59:59",
+        "label": "Sat 하루 끝",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-07T00:00:00",
+        "label": "Sun 자정",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T12:00:00",
+        "label": "Sun 정오",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T23:59:59",
+        "label": "Sun 하루 끝",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-08T00:00:00",
+        "label": "자정 경계: 일 23:59:59 의 다음 초 = 월 00:00:00",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-02-26T12:00:00",
+        "label": "같은 월요일 정오, 다른 날짜",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-02-29T10:00:00",
+        "label": "윤일(목) 10시",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-03-10T12:00:00",
+        "label": "미국 서머타임 시작일(일) 정오",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-11-03T10:00:00",
+        "label": "미국 서머타임 끝나는 날(일) 10시",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-12-31T23:59:59",
+        "label": "해넘이 화 23:59:59",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2025-01-01T00:00:00",
+        "label": "해넘이 수 00:00:00",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2025-06-02T12:00:00",
+        "label": "같은 월요일 정오, 다른 해",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2026-12-10T12:00:00",
+        "label": "골든 DB 캡처 무렵(목) 정오",
+        "status": "closed",
+        "weekday": "Thursday"
+      }
+    ],
+    "london": [
+      {
+        "instant": "2024-01-01T00:00:00",
+        "label": "Mon 자정",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T05:59:59",
+        "label": "Mon 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T06:00:00",
+        "label": "Mon 여는 시각",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T12:00:00",
+        "label": "Mon 정오",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T20:00:00",
+        "label": "Mon 닫는 시각",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T20:00:01",
+        "label": "Mon 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T23:59:59",
+        "label": "Mon 하루 끝",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-02T00:00:00",
+        "label": "Tue 자정",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T04:59:59",
+        "label": "Tue 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T05:00:00",
+        "label": "Tue 여는 시각",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T12:00:00",
+        "label": "Tue 정오",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T21:00:00",
+        "label": "Tue 닫는 시각",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T21:00:01",
+        "label": "Tue 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T23:59:59",
+        "label": "Tue 하루 끝",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-03T00:00:00",
+        "label": "Wed 자정",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T05:59:59",
+        "label": "평일(수) 이른 아침 6시 정각 직전",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T06:00:00",
+        "label": "평일(수) 6시 정각",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T07:59:59",
+        "label": "Wed 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T08:00:00",
+        "label": "Wed 여는 시각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T12:00:00",
+        "label": "Wed 정오",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T18:00:00",
+        "label": "Wed 닫는 시각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T18:00:01",
+        "label": "Wed 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T23:59:59",
+        "label": "Wed 하루 끝",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-04T00:00:00",
+        "label": "Thu 자정",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T06:59:59",
+        "label": "Thu 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T07:00:00",
+        "label": "Thu 여는 시각",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T12:00:00",
+        "label": "Thu 정오",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T19:00:00",
+        "label": "Thu 닫는 시각",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T19:00:01",
+        "label": "Thu 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T23:59:59",
+        "label": "Thu 하루 끝",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-05T00:00:00",
+        "label": "Fri 자정",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T12:00:00",
+        "label": "Fri 정오",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T23:59:59",
+        "label": "Fri 하루 끝",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-06T00:00:00",
+        "label": "Sat 자정",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T06:59:59",
+        "label": "Sat 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T07:00:00",
+        "label": "Sat 여는 시각",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T12:00:00",
+        "label": "Sat 정오",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T19:00:00",
+        "label": "Sat 닫는 시각",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T19:00:01",
+        "label": "Sat 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T23:59:59",
+        "label": "Sat 하루 끝",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-07T00:00:00",
+        "label": "Sun 자정",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T08:59:59",
+        "label": "Sun 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T09:00:00",
+        "label": "Sun 여는 시각",
+        "status": "open",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T12:00:00",
+        "label": "Sun 정오",
+        "status": "open",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T12:00:00",
+        "label": "Sun 닫는 시각",
+        "status": "open",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T12:00:01",
+        "label": "Sun 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T23:59:59",
+        "label": "Sun 하루 끝",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-08T00:00:00",
+        "label": "자정 경계: 일 23:59:59 의 다음 초 = 월 00:00:00",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-02-26T12:00:00",
+        "label": "같은 월요일 정오, 다른 날짜",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-02-29T10:00:00",
+        "label": "윤일(목) 10시",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-03-10T12:00:00",
+        "label": "미국 서머타임 시작일(일) 정오",
+        "status": "open",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-11-03T10:00:00",
+        "label": "미국 서머타임 끝나는 날(일) 10시",
+        "status": "open",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-12-31T23:59:59",
+        "label": "해넘이 화 23:59:59",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2025-01-01T00:00:00",
+        "label": "해넘이 수 00:00:00",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2025-06-02T12:00:00",
+        "label": "같은 월요일 정오, 다른 해",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2026-12-10T12:00:00",
+        "label": "골든 DB 캡처 무렵(목) 정오",
+        "status": "closed",
+        "weekday": "Thursday"
+      }
+    ],
+    "new-york": [
+      {
+        "instant": "2024-01-01T00:00:00",
+        "label": "Mon 자정",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T07:59:59",
+        "label": "Mon 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T08:00:00",
+        "label": "Mon 여는 시각",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T12:00:00",
+        "label": "Mon 정오",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T18:00:00",
+        "label": "Mon 닫는 시각",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T18:00:01",
+        "label": "Mon 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T23:59:59",
+        "label": "Mon 하루 끝",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-02T00:00:00",
+        "label": "Tue 자정",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T07:59:59",
+        "label": "Tue 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T08:00:00",
+        "label": "Tue 여는 시각",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T12:00:00",
+        "label": "Tue 정오",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T20:00:00",
+        "label": "Tue 닫는 시각",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T20:00:01",
+        "label": "Tue 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T23:59:59",
+        "label": "Tue 하루 끝",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-03T00:00:00",
+        "label": "Wed 자정",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T05:59:59",
+        "label": "평일(수) 이른 아침 6시 정각 직전",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T06:00:00",
+        "label": "평일(수) 6시 정각",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T07:59:59",
+        "label": "Wed 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T08:00:00",
+        "label": "Wed 여는 시각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T12:00:00",
+        "label": "Wed 정오",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T20:00:00",
+        "label": "Wed 닫는 시각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T20:00:01",
+        "label": "Wed 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T23:59:59",
+        "label": "Wed 하루 끝",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-04T00:00:00",
+        "label": "Thu 자정",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T07:59:59",
+        "label": "Thu 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T08:00:00",
+        "label": "Thu 여는 시각",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T12:00:00",
+        "label": "Thu 정오",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T17:00:00",
+        "label": "Thu 닫는 시각",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T17:00:01",
+        "label": "Thu 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T23:59:59",
+        "label": "Thu 하루 끝",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-05T00:00:00",
+        "label": "Fri 자정",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T07:59:59",
+        "label": "Fri 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T08:00:00",
+        "label": "Fri 여는 시각",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T12:00:00",
+        "label": "Fri 정오",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T17:00:00",
+        "label": "Fri 닫는 시각",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T17:00:01",
+        "label": "Fri 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T23:59:59",
+        "label": "Fri 하루 끝",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-06T00:00:00",
+        "label": "Sat 자정",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T12:00:00",
+        "label": "Sat 정오",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T23:59:59",
+        "label": "Sat 하루 끝",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-07T00:00:00",
+        "label": "Sun 자정",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T12:00:00",
+        "label": "Sun 정오",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T23:59:59",
+        "label": "Sun 하루 끝",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-08T00:00:00",
+        "label": "자정 경계: 일 23:59:59 의 다음 초 = 월 00:00:00",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-02-26T12:00:00",
+        "label": "같은 월요일 정오, 다른 날짜",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-02-29T10:00:00",
+        "label": "윤일(목) 10시",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-03-10T12:00:00",
+        "label": "미국 서머타임 시작일(일) 정오",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-11-03T10:00:00",
+        "label": "미국 서머타임 끝나는 날(일) 10시",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-12-31T23:59:59",
+        "label": "해넘이 화 23:59:59",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2025-01-01T00:00:00",
+        "label": "해넘이 수 00:00:00",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2025-06-02T12:00:00",
+        "label": "같은 월요일 정오, 다른 해",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2026-12-10T12:00:00",
+        "label": "골든 DB 캡처 무렵(목) 정오",
+        "status": "closed",
+        "weekday": "Thursday"
+      }
+    ],
+    "reykjavik": [
+      {
+        "instant": "2024-01-01T00:00:00",
+        "label": "Mon 자정",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T08:59:59",
+        "label": "Mon 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T09:00:00",
+        "label": "Mon 여는 시각",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T12:00:00",
+        "label": "Mon 정오",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T18:00:00",
+        "label": "Mon 닫는 시각",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T18:00:01",
+        "label": "Mon 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T23:59:59",
+        "label": "Mon 하루 끝",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-02T00:00:00",
+        "label": "Tue 자정",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T08:59:59",
+        "label": "Tue 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T09:00:00",
+        "label": "Tue 여는 시각",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T12:00:00",
+        "label": "Tue 정오",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T20:00:00",
+        "label": "Tue 닫는 시각",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T20:00:01",
+        "label": "Tue 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T23:59:59",
+        "label": "Tue 하루 끝",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-03T00:00:00",
+        "label": "Wed 자정",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T05:59:59",
+        "label": "Wed 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T05:59:59",
+        "label": "평일(수) 이른 아침 6시 정각 직전",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T06:00:00",
+        "label": "평일(수) 6시 정각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T06:00:00",
+        "label": "Wed 여는 시각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T12:00:00",
+        "label": "Wed 정오",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T18:00:00",
+        "label": "Wed 닫는 시각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T18:00:01",
+        "label": "Wed 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T23:59:59",
+        "label": "Wed 하루 끝",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-04T00:00:00",
+        "label": "Thu 자정",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T08:59:59",
+        "label": "Thu 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T09:00:00",
+        "label": "Thu 여는 시각",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T12:00:00",
+        "label": "Thu 정오",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T22:00:00",
+        "label": "Thu 닫는 시각",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T22:00:01",
+        "label": "Thu 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T23:59:59",
+        "label": "Thu 하루 끝",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-05T00:00:00",
+        "label": "Fri 자정",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T08:59:59",
+        "label": "Fri 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T09:00:00",
+        "label": "Fri 여는 시각",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T12:00:00",
+        "label": "Fri 정오",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T18:00:00",
+        "label": "Fri 닫는 시각",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T18:00:01",
+        "label": "Fri 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T23:59:59",
+        "label": "Fri 하루 끝",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-06T00:00:00",
+        "label": "Sat 자정",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T08:59:59",
+        "label": "Sat 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T09:00:00",
+        "label": "Sat 여는 시각",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T12:00:00",
+        "label": "Sat 정오",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T13:00:00",
+        "label": "Sat 닫는 시각",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T13:00:01",
+        "label": "Sat 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T23:59:59",
+        "label": "Sat 하루 끝",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-07T00:00:00",
+        "label": "Sun 자정",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T12:00:00",
+        "label": "Sun 정오",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T23:59:59",
+        "label": "Sun 하루 끝",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-08T00:00:00",
+        "label": "자정 경계: 일 23:59:59 의 다음 초 = 월 00:00:00",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-02-26T12:00:00",
+        "label": "같은 월요일 정오, 다른 날짜",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-02-29T10:00:00",
+        "label": "윤일(목) 10시",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-03-10T12:00:00",
+        "label": "미국 서머타임 시작일(일) 정오",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-11-03T10:00:00",
+        "label": "미국 서머타임 끝나는 날(일) 10시",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-12-31T23:59:59",
+        "label": "해넘이 화 23:59:59",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2025-01-01T00:00:00",
+        "label": "해넘이 수 00:00:00",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2025-06-02T12:00:00",
+        "label": "같은 월요일 정오, 다른 해",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2026-12-10T12:00:00",
+        "label": "골든 DB 캡처 무렵(목) 정오",
+        "status": "closed",
+        "weekday": "Thursday"
+      }
+    ],
+    "wellington": [
+      {
+        "instant": "2024-01-01T00:00:00",
+        "label": "Mon 자정",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T07:59:59",
+        "label": "Mon 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T08:00:00",
+        "label": "Mon 여는 시각",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T12:00:00",
+        "label": "Mon 정오",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T18:00:00",
+        "label": "Mon 닫는 시각",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T18:00:01",
+        "label": "Mon 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-01T23:59:59",
+        "label": "Mon 하루 끝",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-01-02T00:00:00",
+        "label": "Tue 자정",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T12:00:00",
+        "label": "Tue 정오",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-02T23:59:59",
+        "label": "Tue 하루 끝",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2024-01-03T00:00:00",
+        "label": "Wed 자정",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T05:59:59",
+        "label": "평일(수) 이른 아침 6시 정각 직전",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T06:00:00",
+        "label": "평일(수) 6시 정각",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T08:59:59",
+        "label": "Wed 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T09:00:00",
+        "label": "Wed 여는 시각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T12:00:00",
+        "label": "Wed 정오",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T18:00:00",
+        "label": "Wed 닫는 시각",
+        "status": "open",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T18:00:01",
+        "label": "Wed 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-03T23:59:59",
+        "label": "Wed 하루 끝",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2024-01-04T00:00:00",
+        "label": "Thu 자정",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T08:59:59",
+        "label": "Thu 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T09:00:00",
+        "label": "Thu 여는 시각",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T12:00:00",
+        "label": "Thu 정오",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T18:00:00",
+        "label": "Thu 닫는 시각",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T18:00:01",
+        "label": "Thu 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-04T23:59:59",
+        "label": "Thu 하루 끝",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-01-05T00:00:00",
+        "label": "Fri 자정",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T08:59:59",
+        "label": "Fri 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T09:00:00",
+        "label": "Fri 여는 시각",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T12:00:00",
+        "label": "Fri 정오",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T18:00:00",
+        "label": "Fri 닫는 시각",
+        "status": "open",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T18:00:01",
+        "label": "Fri 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-05T23:59:59",
+        "label": "Fri 하루 끝",
+        "status": "closed",
+        "weekday": "Friday"
+      },
+      {
+        "instant": "2024-01-06T00:00:00",
+        "label": "Sat 자정",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T06:59:59",
+        "label": "Sat 여는 시각 1초 전",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T07:00:00",
+        "label": "Sat 여는 시각",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T12:00:00",
+        "label": "Sat 정오",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T13:00:00",
+        "label": "Sat 닫는 시각",
+        "status": "open",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T13:00:01",
+        "label": "Sat 닫는 시각 1초 후",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-06T23:59:59",
+        "label": "Sat 하루 끝",
+        "status": "closed",
+        "weekday": "Saturday"
+      },
+      {
+        "instant": "2024-01-07T00:00:00",
+        "label": "Sun 자정",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T12:00:00",
+        "label": "Sun 정오",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-07T23:59:59",
+        "label": "Sun 하루 끝",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-01-08T00:00:00",
+        "label": "자정 경계: 일 23:59:59 의 다음 초 = 월 00:00:00",
+        "status": "closed",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-02-26T12:00:00",
+        "label": "같은 월요일 정오, 다른 날짜",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2024-02-29T10:00:00",
+        "label": "윤일(목) 10시",
+        "status": "closed",
+        "weekday": "Thursday"
+      },
+      {
+        "instant": "2024-03-10T12:00:00",
+        "label": "미국 서머타임 시작일(일) 정오",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-11-03T10:00:00",
+        "label": "미국 서머타임 끝나는 날(일) 10시",
+        "status": "closed",
+        "weekday": "Sunday"
+      },
+      {
+        "instant": "2024-12-31T23:59:59",
+        "label": "해넘이 화 23:59:59",
+        "status": "closed",
+        "weekday": "Tuesday"
+      },
+      {
+        "instant": "2025-01-01T00:00:00",
+        "label": "해넘이 수 00:00:00",
+        "status": "closed",
+        "weekday": "Wednesday"
+      },
+      {
+        "instant": "2025-06-02T12:00:00",
+        "label": "같은 월요일 정오, 다른 해",
+        "status": "open",
+        "weekday": "Monday"
+      },
+      {
+        "instant": "2026-12-10T12:00:00",
+        "label": "골든 DB 캡처 무렵(목) 정오",
+        "status": "closed",
+        "weekday": "Thursday"
+      }
+    ]
+  },
+  "phrases": {
+    "closed": "Sorry, this location is currently closed",
+    "open": "This location is currently open"
+  },
+  "time_model": "시각은 freezegun.freeze_time(<instant>) 로 고정한다(tz_offset=0). instant 는 시간대 표시가 없는 벽시계 값이고 UTC 로 읽어도 같다: LocationPage.is_open 이 datetime.now()(시간대 없는 현지 시각)를 쓰고, settings.TIME_ZONE=UTC, USE_TZ=True 이다. freezegun 아래에서는 호스트의 시간대와 상관없이 now() 가 instant 와 같다.",
+  "timezone_settings": {
+    "TIME_ZONE": "UTC",
+    "USE_TZ": true
+  }
+}

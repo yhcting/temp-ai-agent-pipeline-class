@@ -1,0 +1,288 @@
+{
+  "env": {
+    "django": "4.0.10",
+    "python": "3.10.22",
+    "wagtail": "2.16.3"
+  },
+  "tree": [
+    {
+      "depth": 1,
+      "live": true,
+      "path": "0001",
+      "slug": "root",
+      "title": "Root",
+      "type": "Page",
+      "url_path": "/"
+    },
+    {
+      "depth": 2,
+      "live": true,
+      "path": "00010002",
+      "slug": "home",
+      "title": "Welcome to the Wagtail Bakery!",
+      "type": "HomePage",
+      "url_path": "/home/"
+    },
+    {
+      "depth": 3,
+      "live": true,
+      "path": "000100020001",
+      "slug": "breads",
+      "title": "Breads",
+      "type": "BreadsIndexPage",
+      "url_path": "/home/breads/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200010003",
+      "slug": "anadama-bread",
+      "title": "Anadama",
+      "type": "BreadPage",
+      "url_path": "/home/breads/anadama-bread/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200010004",
+      "slug": "anpan",
+      "title": "Anpan",
+      "type": "BreadPage",
+      "url_path": "/home/breads/anpan/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200010005",
+      "slug": "appam-hoppers",
+      "title": "Appam",
+      "type": "BreadPage",
+      "url_path": "/home/breads/appam-hoppers/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200010006",
+      "slug": "arepa",
+      "title": "Arepa",
+      "type": "BreadPage",
+      "url_path": "/home/breads/arepa/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200010008",
+      "slug": "bagel",
+      "title": "Bagel",
+      "type": "BreadPage",
+      "url_path": "/home/breads/bagel/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200010009",
+      "slug": "baguette-french-stick-french-bread",
+      "title": "Baguette",
+      "type": "BreadPage",
+      "url_path": "/home/breads/baguette-french-stick-french-bread/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "000100020001000B",
+      "slug": "bammy",
+      "title": "Bammy",
+      "type": "BreadPage",
+      "url_path": "/home/breads/bammy/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "000100020001000I",
+      "slug": "bazin",
+      "title": "Bazin",
+      "type": "BreadPage",
+      "url_path": "/home/breads/bazin/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "000100020001000M",
+      "slug": "bhakri",
+      "title": "Bhakri",
+      "type": "BreadPage",
+      "url_path": "/home/breads/bhakri/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "000100020001000Q",
+      "slug": "black-bread",
+      "title": "Black bread",
+      "type": "BreadPage",
+      "url_path": "/home/breads/black-bread/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "000100020001000S",
+      "slug": "bolani",
+      "title": "Bolani",
+      "type": "BreadPage",
+      "url_path": "/home/breads/bolani/"
+    },
+    {
+      "depth": 3,
+      "live": true,
+      "path": "000100020003",
+      "slug": "locations",
+      "title": "Locations",
+      "type": "LocationsIndexPage",
+      "url_path": "/home/locations/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200030001",
+      "slug": "new-york",
+      "title": "Hof",
+      "type": "LocationPage",
+      "url_path": "/home/locations/new-york/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200030002",
+      "slug": "reykjavik",
+      "title": "Reykjavik",
+      "type": "LocationPage",
+      "url_path": "/home/locations/reykjavik/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200030003",
+      "slug": "london",
+      "title": "Vik",
+      "type": "LocationPage",
+      "url_path": "/home/locations/london/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200030004",
+      "slug": "wellington",
+      "title": "Selfoss",
+      "type": "LocationPage",
+      "url_path": "/home/locations/wellington/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200030005",
+      "slug": "hofn",
+      "title": "Höfn",
+      "type": "LocationPage",
+      "url_path": "/home/locations/hofn/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200030006",
+      "slug": "akranes",
+      "title": "Akranes",
+      "type": "LocationPage",
+      "url_path": "/home/locations/akranes/"
+    },
+    {
+      "depth": 3,
+      "live": true,
+      "path": "000100020004",
+      "slug": "blog",
+      "title": "Blog",
+      "type": "BlogIndexPage",
+      "url_path": "/home/blog/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200040001",
+      "slug": "wild-yeast",
+      "title": "Tracking Wild Yeast",
+      "type": "BlogPage",
+      "url_path": "/home/blog/wild-yeast/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200040002",
+      "slug": "bread-circuses",
+      "title": "Bread and Circuses",
+      "type": "BlogPage",
+      "url_path": "/home/blog/bread-circuses/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200040003",
+      "slug": "icelandic-baking",
+      "title": "The Great Icelandic Baking Show",
+      "type": "BlogPage",
+      "url_path": "/home/blog/icelandic-baking/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200040004",
+      "slug": "joy-baking-soda",
+      "title": "The Joy of (Baking) Soda",
+      "type": "BlogPage",
+      "url_path": "/home/blog/joy-baking-soda/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200040005",
+      "slug": "sliced-bread",
+      "title": "The Greatest Thing Since Sliced Bread",
+      "type": "BlogPage",
+      "url_path": "/home/blog/sliced-bread/"
+    },
+    {
+      "depth": 4,
+      "live": true,
+      "path": "0001000200040006",
+      "slug": "desserts-benefits",
+      "title": "Desserts with Benefits",
+      "type": "BlogPage",
+      "url_path": "/home/blog/desserts-benefits/"
+    },
+    {
+      "depth": 3,
+      "live": true,
+      "path": "000100020005",
+      "slug": "gallery",
+      "title": "Gallery",
+      "type": "GalleryPage",
+      "url_path": "/home/gallery/"
+    },
+    {
+      "depth": 3,
+      "live": true,
+      "path": "000100020006",
+      "slug": "contact-us",
+      "title": "Contact Us",
+      "type": "FormPage",
+      "url_path": "/home/contact-us/"
+    },
+    {
+      "depth": 3,
+      "live": true,
+      "path": "000100020007",
+      "slug": "about",
+      "title": "About",
+      "type": "StandardPage",
+      "url_path": "/home/about/"
+    }
+  ]
+}
