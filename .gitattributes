@@ -11,3 +11,4 @@
 *.otf binary
 *.svg text eol=lf
 *.bundle binary
+*.sqlite3 binary

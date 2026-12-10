@@ -1,0 +1,8 @@
+# 테스트 도구 — 2.16(Python 3.10)과 목표 판(Python 3.12) 양쪽에서 설치되도록 고른다.
+# beautifulsoup4는 wagtail이 이미 끌어온다(넣지 않는다).
+-r base.txt
+pytest
+pytest-django
+pytest-playwright
+freezegun
+pip-audit
