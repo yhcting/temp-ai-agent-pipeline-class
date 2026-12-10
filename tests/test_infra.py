@@ -8,7 +8,10 @@ from tests.helpers import ROOT, soup
 
 def test_db_is_golden_copy_with_expected_counts():
     """DB 복사본의 페이지·이미지 수가 golden/counts.json 과 같다."""
-    from wagtail.core.models import Page
+    try:
+        from wagtail.models import Page  # Wagtail 3+
+    except ImportError:
+        from wagtail.core.models import Page  # Wagtail 2.x
     from wagtail.images.models import Image
 
     counts = json.loads((ROOT / 'golden' / 'counts.json').read_text(encoding='utf-8'))

@@ -86,8 +86,11 @@ def test_pages_detail(client, case):
 
 @pytest.mark.parametrize('case', cases('api_images.json'))
 def test_images(client, case):
-    """/api/v2/images/ 목록과 이미지 37개 상세의 항목 이름과 값(download_url 포함)이 그대로다. (외부 연동 API)"""
-    replay(client, case)
+    """/api/v2/images/ 목록과 이미지 37개 상세의 항목 이름과 값(download_url 포함)이 그대로다. 검색 관련도 순위만 예외. (외부 연동 API)"""
+    if is_relevance_ordered(case):
+        replay_search_without_ranking(client, case)
+    else:
+        replay(client, case)
 
 
 @pytest.mark.parametrize('case', cases('api_documents.json'))

@@ -66,7 +66,10 @@ def crawl(c, live_urls):
 
 
 def capture_links():
-    from wagtail.core.models import Page
+    try:
+        from wagtail.models import Page  # Wagtail 3+
+    except ImportError:
+        from wagtail.core.models import Page  # Wagtail 2.x
 
     c = client()
     home = c.get('/')

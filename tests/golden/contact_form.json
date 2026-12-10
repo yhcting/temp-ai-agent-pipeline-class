@@ -30,7 +30,7 @@
       "kind": "email",
       "label": "Your Email",
       "marked_required": true,
-      "maxlength": null,
+      "maxlength": "320",
       "name": "your_email",
       "options": null,
       "value": "you@example.com"

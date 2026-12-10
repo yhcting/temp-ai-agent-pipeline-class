@@ -70,11 +70,12 @@ def client():
 
 
 @pytest.fixture(scope='session')
-def bakery_server():
+def bakery_server(django_db_setup):
     """브라우저 테스트용 서버. 별도 프로세스로 runserver를 띄우고 끝나면 이 프로세스만 종료한다.
 
     pytest-django의 live_server는 테스트가 끝날 때 DB를 비워서 쓰지 않는다.
     서버 프로세스는 이 세션의 골든 복사본 DB를 같이 쓴다(BAKERY_TEST_DB). 브라우저 테스트는 읽기만 한다.
+    django_db_setup을 요구해 서버를 띄우기 전에 복사본에 migrate가 끝나 있게 한다(브라우저 테스트만 따로 돌릴 때를 위해).
     """
     with socket.socket() as s:
         s.bind(('127.0.0.1', 0))

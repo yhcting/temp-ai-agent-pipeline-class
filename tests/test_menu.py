@@ -114,7 +114,10 @@ def test_all_screens_reachable_from_home_by_links(client):
             if target and not target.startswith(skip) and target not in seen:
                 queue.append(target)
     assert seen == LINKS['reachable_from_home']
-    from wagtail.core.models import Page
+    try:
+        from wagtail.models import Page  # Wagtail 3+
+    except ImportError:
+        from wagtail.core.models import Page  # Wagtail 2.x
     live = sorted(p.url for p in Page.objects.live().filter(depth__gt=1).specific() if p.url)
     reached = {v['final'] for v in seen.values()}
     assert sorted(u for u in live if u not in reached) == LINKS['live_pages_not_reachable']

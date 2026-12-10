@@ -468,7 +468,7 @@
       "title": "Wagtail demo bakery"
     },
     {
-      "col_text": "Search results You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+      "col_text": "Search results You searched for “bread” Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
       "group": "mixed",
       "h1": [
         "Search results"
@@ -478,12 +478,6 @@
         "q": "bread"
       },
       "results": [
-        {
-          "href": "/breads/bagel/",
-          "label": "Bread",
-          "li_text": "Bread Bagel",
-          "title": "Bagel"
-        },
         {
           "href": "/breads/black-bread/",
           "label": "Bread",
@@ -519,7 +513,7 @@
       "title": "Wagtail demo bakery"
     },
     {
-      "col_text": "Search results You searched for “soda” Bread Bammy Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda",
+      "col_text": "Search results You searched for “soda” Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda",
       "group": "mixed",
       "h1": [
         "Search results"
@@ -529,12 +523,6 @@
         "q": "soda"
       },
       "results": [
-        {
-          "href": "/breads/bammy/",
-          "label": "Bread",
-          "li_text": "Bread Bammy",
-          "title": "Bammy"
-        },
         {
           "href": "/blog/bread-circuses/",
           "label": "Blog post:",
@@ -558,7 +546,7 @@
       "title": "Wagtail demo bakery"
     },
     {
-      "col_text": "Search results You searched for “baking” Bread Bammy Blog post: Tracking Wild Yeast Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda",
+      "col_text": "Search results You searched for “baking” Blog post: Tracking Wild Yeast Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda",
       "group": "mixed",
       "h1": [
         "Search results"
@@ -568,12 +556,6 @@
         "q": "baking"
       },
       "results": [
-        {
-          "href": "/breads/bammy/",
-          "label": "Bread",
-          "li_text": "Bread Bammy",
-          "title": "Bammy"
-        },
         {
           "href": "/blog/wild-yeast/",
           "label": "Blog post:",
@@ -876,7 +858,7 @@
       "title": "Wagtail demo bakery"
     },
     {
-      "col_text": "Search results You searched for “BREAD” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+      "col_text": "Search results You searched for “BREAD” Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
       "group": "case",
       "h1": [
         "Search results"
@@ -886,12 +868,6 @@
         "q": "BREAD"
       },
       "results": [
-        {
-          "href": "/breads/bagel/",
-          "label": "Bread",
-          "li_text": "Bread Bagel",
-          "title": "Bagel"
-        },
         {
           "href": "/breads/black-bread/",
           "label": "Bread",
@@ -927,7 +903,7 @@
       "title": "Wagtail demo bakery"
     },
     {
-      "col_text": "Search results You searched for “Bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+      "col_text": "Search results You searched for “Bread” Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
       "group": "case",
       "h1": [
         "Search results"
@@ -937,12 +913,6 @@
         "q": "Bread"
       },
       "results": [
-        {
-          "href": "/breads/bagel/",
-          "label": "Bread",
-          "li_text": "Bread Bagel",
-          "title": "Bagel"
-        },
         {
           "href": "/breads/black-bread/",
           "label": "Bread",
@@ -1194,7 +1164,7 @@
       "title": "Wagtail demo bakery"
     },
     {
-      "col_text": "Search results You searched for “\"bread\"” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+      "col_text": "Search results You searched for “\"bread\"” Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
       "group": "engine_sensitive",
       "h1": [
         "Search results"
@@ -1204,12 +1174,6 @@
         "q": "\"bread\""
       },
       "results": [
-        {
-          "href": "/breads/bagel/",
-          "label": "Bread",
-          "li_text": "Bread Bagel",
-          "title": "Bagel"
-        },
         {
           "href": "/breads/black-bread/",
           "label": "Bread",
@@ -1245,7 +1209,7 @@
       "title": "Wagtail demo bakery"
     },
     {
-      "col_text": "Search results You searched for “bread*” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+      "col_text": "Search results You searched for “bread*” Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
       "group": "engine_sensitive",
       "h1": [
         "Search results"
@@ -1255,12 +1219,6 @@
         "q": "bread*"
       },
       "results": [
-        {
-          "href": "/breads/bagel/",
-          "label": "Bread",
-          "li_text": "Bread Bagel",
-          "title": "Bagel"
-        },
         {
           "href": "/breads/black-bread/",
           "label": "Bread",
